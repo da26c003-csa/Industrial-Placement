@@ -1,0 +1,10 @@
+reference_filename,samples_using_reference,minimum_gap_days,median_gap_days,maximum_gap_days,over_24_hours,over_7_days,over_14_days
+white_2026-09-09_device_1_channel_1.csv,204,0.014,17.02,19.077,185,185,185
+white_2026-09-09_device_2_channel_2.csv,120,0.006,15.898,17.053,102,102,102
+white_2026-08-01_device_1_channel_1.csv,12,0.063,0.087,0.1,0,0,0
+white_2026-08-13_device_2_channel_2.csv,42,0.002,0.037,0.099,0,0,0
+white_2026-08-01_device_2_channel_2.csv,10,0.066,0.077,0.086,0,0,0
+white_2026-08-05_device_1_channel_1.csv,11,0.003,0.008,0.015,0,0,0
+white_2026-08-06_device_1_channel_1.csv,11,0.002,0.007,0.012,0,0,0
+white_2026-08-10_device_1_channel_1.csv,30,0.002,0.022,0.151,0,0,0
+UNMATCHED,2,,,,,,
