@@ -1,0 +1,16 @@
+dataset,fold,samples,physical_fruits
+raw_intensity,1,88,42
+raw_intensity,2,88,42
+raw_intensity,3,89,43
+raw_intensity,4,89,43
+raw_intensity,5,88,43
+recent_reference,1,29,13
+recent_reference,2,32,14
+recent_reference,3,33,15
+recent_reference,4,28,13
+recent_reference,5,31,14
+white_referenced,1,88,42
+white_referenced,2,88,42
+white_referenced,3,87,42
+white_referenced,4,89,43
+white_referenced,5,88,43

@@ -1,0 +1,201 @@
+dataset,model,evaluation_level,scope,samples,rmse,mae,r2
+raw_intensity,training_mean,subsample,overall,442,5.432559095252946,4.042150207328186,-0.00441420377493662
+raw_intensity,training_mean,subsample,fruit_type:Guava,326,3.432022687761075,2.863223092212671,-1.3499497065069077
+raw_intensity,training_mean,subsample,fruit_type:Mango,116,8.907924826647555,7.3553419273942025,-2.015445901207721
+raw_intensity,training_mean,subsample,variety:Indian,2,7.5049582707810725,7.5007932011331455,-900.1903783386435
+raw_intensity,training_mean,subsample,variety:Neelam,54,12.399710599826701,12.078332405643907,-18.954193796843786
+raw_intensity,training_mean,subsample,variety:Red guava,136,4.32037615063217,4.143435482622012,-11.543125236719293
+raw_intensity,training_mean,subsample,variety:Thai guava,11,5.691773198804526,5.620869020545883,-40.01224251665798
+raw_intensity,training_mean,subsample,variety:Totapuri,62,3.8143997696866463,3.241769575370267,-1.8944184561579984
+raw_intensity,training_mean,subsample,variety:White guava,177,2.168529246655669,1.6557760270986792,-0.4207240602976845
+raw_intensity,training_mean,physical_fruit,overall,213,5.443074148586312,4.0329716748445525,-0.003908985066882087
+raw_intensity,training_mean,physical_fruit,fruit_type:Guava,160,3.3669754442412807,2.7958545157727954,-1.367662206719375
+raw_intensity,training_mean,physical_fruit,fruit_type:Mango,53,9.211067159091963,7.767664985249857,-2.3446933877722946
+raw_intensity,training_mean,physical_fruit,variety:Indian,1,7.5007932011331455,7.5007932011331455,
+raw_intensity,training_mean,physical_fruit,variety:Neelam,27,12.345751473318103,12.078332405643911,-22.927236985428866
+raw_intensity,training_mean,physical_fruit,variety:Red guava,67,4.252687029395382,4.110437408195973,-14.300626187009966
+raw_intensity,training_mean,physical_fruit,variety:Thai guava,4,5.601250369033568,5.535862702261488,-42.379407285918596
+raw_intensity,training_mean,physical_fruit,variety:Totapuri,26,3.830266812295883,3.291202664071416,-2.101429090564343
+raw_intensity,training_mean,physical_fruit,variety:White guava,88,2.1856131195067072,1.6169678655038409,-0.42270566179133917
+raw_intensity,fruit_type_mean,subsample,overall,442,3.2812221040623455,2.5959914762028724,0.6335833632407677
+raw_intensity,fruit_type_mean,subsample,fruit_type:Guava,326,2.248043843316803,1.8675700167212947,-0.008249049571265488
+raw_intensity,fruit_type_mean,subsample,fruit_type:Mango,116,5.178911490040464,4.643106957159718,-0.019237589741340377
+raw_intensity,fruit_type_mean,subsample,variety:Indian,2,4.870596528606362,4.864176245210729,-378.5633687115575
+raw_intensity,fruit_type_mean,subsample,variety:Neelam,54,5.598986435695357,5.112482098194402,-3.0684587607038374
+raw_intensity,fruit_type_mean,subsample,variety:Red guava,136,1.981007907218591,1.6575072819234398,-1.6371513574491972
+raw_intensity,fruit_type_mean,subsample,variety:Thai guava,11,3.1253098797282597,2.9938213702006804,-11.365295910897418
+raw_intensity,fruit_type_mean,subsample,variety:Totapuri,62,4.783073917017766,4.23429635045209,-3.5511703214198898
+raw_intensity,fruit_type_mean,subsample,variety:White guava,177,2.3275561339735886,1.925121172581499,-0.6367392426968868
+raw_intensity,fruit_type_mean,physical_fruit,overall,213,3.1791225677136965,2.519642726058286,0.6575316951461359
+raw_intensity,fruit_type_mean,physical_fruit,fruit_type:Guava,160,2.196355090960025,1.835462601775546,-0.007499766017821985
+raw_intensity,fruit_type_mean,physical_fruit,fruit_type:Mango,53,5.10441284173977,4.585092157855236,-0.027136113880837254
+raw_intensity,fruit_type_mean,physical_fruit,variety:Indian,1,4.864176245210729,4.864176245210729,
+raw_intensity,fruit_type_mean,physical_fruit,variety:Neelam,27,5.478449195582823,5.015878473292904,-3.7116472449694493
+raw_intensity,fruit_type_mean,physical_fruit,variety:Red guava,67,1.8748625454300885,1.5934423598827425,-1.9738648386633693
+raw_intensity,fruit_type_mean,physical_fruit,variety:Thai guava,4,3.0312653474046467,2.908017609784851,-11.704616273248746
+raw_intensity,fruit_type_mean,physical_fruit,variety:Totapuri,26,4.684486111833282,4.137737137977656,-3.6390356775085246
+raw_intensity,fruit_type_mean,physical_fruit,variety:White guava,88,2.325523596757284,1.9365583123590169,-0.6106826595992714
+raw_intensity,variety_mean,subsample,overall,442,1.9134845122661437,1.4536536382054726,0.8753897320564983
+raw_intensity,variety_mean,subsample,fruit_type:Guava,326,1.6274281489942677,1.2637845393713822,0.47160108831997705
+raw_intensity,variety_mean,subsample,fruit_type:Mango,116,2.55108269890611,1.9872512780323124,0.7526866675267591
+raw_intensity,variety_mean,subsample,variety:Indian,2,4.870596528606362,4.864176245210729,-378.5633687115575
+raw_intensity,variety_mean,subsample,variety:Neelam,54,2.8425997595279004,2.175469696969697,-0.04867886994613979
+raw_intensity,variety_mean,subsample,variety:Red guava,136,1.2306925572429026,1.0190809191906527,-0.01779845382414247
+raw_intensity,variety_mean,subsample,variety:Thai guava,11,1.043721458207712,0.9890151515151518,-0.37907399415265863
+raw_intensity,variety_mean,subsample,variety:Totapuri,62,2.266838417329659,1.823319106699752,-0.022233318787932443
+raw_intensity,variety_mean,subsample,variety:White guava,177,1.8380839451840358,1.4281990715709247,-0.02072758396172336
+raw_intensity,variety_mean,physical_fruit,overall,213,1.834073337214027,1.3785760243099032,0.8860172226804854
+raw_intensity,variety_mean,physical_fruit,fruit_type:Guava,160,1.5992959791059014,1.21561291336489,0.46580780968016466
+raw_intensity,variety_mean,physical_fruit,fruit_type:Mango,53,2.4077512632926243,1.8705401328231515,0.7714613525549932
+raw_intensity,variety_mean,physical_fruit,variety:Indian,1,4.864176245210729,4.864176245210729,
+raw_intensity,variety_mean,physical_fruit,variety:Neelam,27,2.597138786116283,1.9905521885521884,-0.05888258817021619
+raw_intensity,variety_mean,physical_fruit,variety:Red guava,67,1.098149093973393,0.9158245198261055,-0.020246174315319942
+raw_intensity,variety_mean,physical_fruit,variety:Thai guava,4,1.0005141907206188,0.992708333333334,-0.3840766701073002
+raw_intensity,variety_mean,physical_fruit,variety:Totapuri,26,2.193842774716626,1.7459122287968443,-0.01745404096816361
+raw_intensity,variety_mean,physical_fruit,variety:White guava,88,1.8487646043858763,1.4125319742214688,-0.017962354256826574
+raw_intensity,extra_trees,subsample,overall,442,3.2083690323279437,2.238669666953879,0.649673848088727
+raw_intensity,extra_trees,subsample,fruit_type:Guava,326,2.5028990444271733,1.7912178316391358,-0.2498126968194463
+raw_intensity,extra_trees,subsample,fruit_type:Mango,116,4.649394745898454,3.4961636179246254,0.17853077944980622
+raw_intensity,extra_trees,subsample,variety:Indian,2,5.295088241267801,5.245862500000003,-447.6073517250006
+raw_intensity,extra_trees,subsample,variety:Neelam,54,6.159529511218296,5.105831083438202,-3.923865351275351
+raw_intensity,extra_trees,subsample,variety:Red guava,136,2.695681602053866,1.8798622862205312,-3.883147330419698
+raw_intensity,extra_trees,subsample,variety:Thai guava,11,3.437950161224761,2.795137500000004,-13.962959391493076
+raw_intensity,extra_trees,subsample,variety:Totapuri,62,2.720316896841883,2.0941951802192516,-0.4721358941389773
+raw_intensity,extra_trees,subsample,variety:White guava,177,2.2143173619119074,1.6216808174483948,-0.48135414941431276
+raw_intensity,extra_trees,physical_fruit,overall,213,2.9276494169026788,2.091630660639826,0.7095683257396224
+raw_intensity,extra_trees,physical_fruit,fruit_type:Guava,160,2.16156745903371,1.6331273622653169,0.024162662165444826
+raw_intensity,extra_trees,physical_fruit,fruit_type:Mango,53,4.510095813886937,3.4757915613930583,0.19812264254577283
+raw_intensity,extra_trees,physical_fruit,variety:Indian,1,5.245862500000003,5.245862500000003,
+raw_intensity,extra_trees,physical_fruit,variety:Neelam,27,5.829644617119483,4.991554138993758,-4.3350887892731365
+raw_intensity,extra_trees,physical_fruit,variety:Red guava,67,2.2697537047874623,1.672191709652083,-3.3585278667733682
+raw_intensity,extra_trees,physical_fruit,variety:Thai guava,4,3.169917920991755,2.8203895833333377,-12.893436387035257
+raw_intensity,extra_trees,physical_fruit,variety:Totapuri,26,2.4844337189617773,1.9017304231154095,-0.3048441141646119
+raw_intensity,extra_trees,physical_fruit,variety:White guava,88,1.9502268018856264,1.5083649157094063,-0.13276213464663922
+white_referenced,training_mean,subsample,overall,440,5.4205512725009415,4.035270800391342,-0.0039126738923460636
+white_referenced,training_mean,subsample,fruit_type:Guava,324,3.4165214515553592,2.857157876947281,-1.3819937313976642
+white_referenced,training_mean,subsample,fruit_type:Mango,116,8.879614867415762,7.325862069321305,-1.9963097946432207
+white_referenced,training_mean,subsample,variety:Neelam,54,12.365925373573084,12.044388586142766,-18.845604404180005
+white_referenced,training_mean,subsample,variety:Red guava,136,4.354077401335582,4.178470518063652,-11.739574671157927
+white_referenced,training_mean,subsample,variety:Thai guava,11,5.714320440868801,5.64389360382085,-40.337815758659254
+white_referenced,training_mean,subsample,variety:Totapuri,62,3.7863230607082206,3.2161776837026137,-1.8519652983570913
+white_referenced,training_mean,subsample,variety:White guava,177,2.184244842520844,1.6687250397301303,-0.44139099882369215
+white_referenced,training_mean,physical_fruit,overall,212,5.430760925910918,4.026036439144348,-0.0034107486575691848
+white_referenced,training_mean,physical_fruit,fruit_type:Guava,159,3.349638305078466,2.7887940709115457,-1.4023077995622808
+white_referenced,training_mean,physical_fruit,fruit_type:Mango,53,9.182179839943043,7.737763543842754,-2.3237473416024086
+white_referenced,training_mean,physical_fruit,variety:Neelam,27,12.311818177111784,12.044388586142762,-22.795885857209377
+white_referenced,training_mean,physical_fruit,variety:Red guava,67,4.286494182545905,4.145366555123859,-14.54486078785384
+white_referenced,training_mean,physical_fruit,variety:Thai guava,4,5.622254914300406,5.556968570263542,-42.70536063062488
+white_referenced,training_mean,physical_fruit,variety:Totapuri,26,3.802201822542418,3.265499076838898,-2.056146244232286
+white_referenced,training_mean,physical_fruit,variety:White guava,88,2.201479452592591,1.6301229977338978,-0.44343673798491
+white_referenced,fruit_type_mean,subsample,overall,440,3.2717856859324876,2.586011875120627,0.6342547288975435
+white_referenced,fruit_type_mean,subsample,fruit_type:Guava,324,2.2213647534166814,1.8495210432794709,-0.006959639305474052
+white_referenced,fruit_type_mean,subsample,fruit_type:Mango,116,5.178911490040464,4.643106957159718,-0.019237589741340377
+white_referenced,fruit_type_mean,subsample,variety:Neelam,54,5.598986435695357,5.112482098194402,-3.0684587607038374
+white_referenced,fruit_type_mean,subsample,variety:Red guava,136,2.0057669590327145,1.6815603409619635,-1.7034826345242018
+white_referenced,fruit_type_mean,subsample,variety:Thai guava,11,3.1445436502744086,3.0141604497258068,-11.517961152816628
+white_referenced,fruit_type_mean,subsample,variety:Totapuri,62,4.783073917017766,4.23429635045209,-3.5511703214198898
+white_referenced,fruit_type_mean,subsample,variety:White guava,177,2.307998903239492,1.9061968740380657,-0.6093494800286503
+white_referenced,fruit_type_mean,physical_fruit,overall,212,3.1683148693270327,2.508711933494788,0.6584816443056263
+white_referenced,fruit_type_mean,physical_fruit,fruit_type:Guava,159,2.1677827371054517,1.8165851920413056,-0.0061537025254025934
+white_referenced,fruit_type_mean,physical_fruit,fruit_type:Mango,53,5.10441284173977,4.585092157855236,-0.027136113880837254
+white_referenced,fruit_type_mean,physical_fruit,variety:Neelam,27,5.478449195582823,5.015878473292904,-3.7116472449694493
+white_referenced,fruit_type_mean,physical_fruit,variety:Red guava,67,1.9002849897472927,1.6187851099112154,-2.055060643931409
+white_referenced,fruit_type_mean,physical_fruit,variety:Thai guava,4,3.0494447232543953,2.9266617660162164,-11.857459749936444
+white_referenced,fruit_type_mean,physical_fruit,variety:Totapuri,26,4.684486111833282,4.137737137977656,-3.6390356775085246
+white_referenced,fruit_type_mean,physical_fruit,variety:White guava,88,2.306233698980113,1.9167249557551285,-0.5840727007816029
+white_referenced,variety_mean,subsample,overall,440,1.8895066308242507,1.438151262719085,0.8780151590709973
+white_referenced,variety_mean,subsample,fruit_type:Guava,324,1.5869577180497252,1.2415598992118801,0.4860711215046176
+white_referenced,variety_mean,subsample,fruit_type:Mango,116,2.55108269890611,1.9872512780323124,0.7526866675267591
+white_referenced,variety_mean,subsample,variety:Neelam,54,2.8425997595279004,2.175469696969697,-0.04867886994613979
+white_referenced,variety_mean,subsample,variety:Red guava,136,1.2306925572429026,1.0190809191906527,-0.01779845382414247
+white_referenced,variety_mean,subsample,variety:Thai guava,11,1.043721458207712,0.9890151515151518,-0.37907399415265863
+white_referenced,variety_mean,subsample,variety:Totapuri,62,2.266838417329659,1.823319106699752,-0.022233318787932443
+white_referenced,variety_mean,subsample,variety:White guava,177,1.8380839451840358,1.4281990715709247,-0.02072758396172336
+white_referenced,variety_mean,physical_fruit,overall,212,1.8077852025742474,1.362134513833956,0.8888137625014605
+white_referenced,variety_mean,physical_fruit,fruit_type:Guava,159,1.5572500557819247,1.192665974170891,0.4807822475898016
+white_referenced,variety_mean,physical_fruit,fruit_type:Mango,53,2.4077512632926243,1.8705401328231515,0.7714613525549932
+white_referenced,variety_mean,physical_fruit,variety:Neelam,27,2.597138786116283,1.9905521885521884,-0.05888258817021619
+white_referenced,variety_mean,physical_fruit,variety:Red guava,67,1.098149093973393,0.9158245198261055,-0.020246174315319942
+white_referenced,variety_mean,physical_fruit,variety:Thai guava,4,1.0005141907206188,0.992708333333334,-0.3840766701073002
+white_referenced,variety_mean,physical_fruit,variety:Totapuri,26,2.193842774716626,1.7459122287968443,-0.01745404096816361
+white_referenced,variety_mean,physical_fruit,variety:White guava,88,1.8487646043858763,1.4125319742214688,-0.017962354256826574
+white_referenced,extra_trees,subsample,overall,440,3.1879794131033456,2.265221578101161,0.6527517706005246
+white_referenced,extra_trees,subsample,fruit_type:Guava,324,2.434434613227824,1.7570892015294017,-0.20939603090213854
+white_referenced,extra_trees,subsample,fruit_type:Mango,116,4.690081899322282,3.6844878712843525,0.16409041009960268
+white_referenced,extra_trees,subsample,variety:Neelam,54,5.970358581074476,5.00487916122957,-3.6260670055499515
+white_referenced,extra_trees,subsample,variety:Red guava,136,2.448143368285152,1.7473020226537652,-3.0275072720380125
+white_referenced,extra_trees,subsample,variety:Thai guava,11,2.901735360348846,2.4544670962775927,-9.65942917222599
+white_referenced,extra_trees,subsample,variety:Totapuri,62,3.179564050346186,2.5344696510094864,-1.0111481313561161
+white_referenced,extra_trees,subsample,variety:White guava,177,2.391667423625188,1.7212694246076865,-0.7281472480337858
+white_referenced,extra_trees,physical_fruit,overall,212,2.903466586331773,2.131107996878245,0.7131921429280328
+white_referenced,extra_trees,physical_fruit,fruit_type:Guava,159,2.1341319624314026,1.6307243047559448,0.024841157826129723
+white_referenced,extra_trees,physical_fruit,fruit_type:Mango,53,4.478494744059256,3.6322590732451454,0.20932036754782368
+white_referenced,extra_trees,physical_fruit,variety:Neelam,27,5.643102753602362,4.969991969871541,-3.9991182222813126
+white_referenced,extra_trees,physical_fruit,variety:Red guava,67,2.0926325175351908,1.5889109478663326,-2.7048301208288015
+white_referenced,extra_trees,physical_fruit,variety:Thai guava,4,2.7126605045302576,2.433548486515921,-9.174299813713452
+white_referenced,extra_trees,physical_fruit,variety:Totapuri,26,2.7956839645983793,2.243074911363887,-0.6522659462681482
+white_referenced,extra_trees,physical_fruit,variety:White guava,88,2.1355593870813845,1.6260674659441738,-0.35828776312962374
+recent_reference,training_mean,subsample,overall,153,6.787759089589597,5.733709853371576,-0.018588814199064663
+recent_reference,training_mean,subsample,fruit_type:Guava,37,9.014554177099239,8.892514550218303,-44.57511082402669
+recent_reference,training_mean,subsample,fruit_type:Mango,116,5.903367770327585,4.726160079377363,-0.32433584629448453
+recent_reference,training_mean,subsample,variety:Neelam,54,8.16364196174961,7.639959294333223,-7.649260672372588
+recent_reference,training_mean,subsample,variety:Red guava,12,9.505064953107292,9.465961329134332,-178.7935517667433
+recent_reference,training_mean,subsample,variety:Thai guava,11,10.286090928921709,10.249762134137969,-132.9427041050795
+recent_reference,training_mean,subsample,variety:Totapuri,62,2.675270307059198,2.188334956673873,-0.42378444014418615
+recent_reference,training_mean,subsample,variety:White guava,14,7.361606335318199,7.334579923781967,-195.12032082523288
+recent_reference,training_mean,physical_fruit,overall,69,6.828801497548193,5.845324496023625,-0.022690696284253686
+recent_reference,training_mean,physical_fruit,fruit_type:Guava,16,8.947743518599017,8.836268866143891,-49.057865935580466
+recent_reference,training_mean,physical_fruit,fruit_type:Mango,53,6.044880474522789,4.942397893723168,-0.4404953143031203
+recent_reference,training_mean,physical_fruit,variety:Neelam,27,8.081448296012324,7.639959294333223,-9.252644247417718
+recent_reference,training_mean,physical_fruit,variety:Red guava,6,9.50344287242551,9.46596132913433,-190.48146946174225
+recent_reference,training_mean,physical_fruit,variety:Thai guava,4,10.206062133409207,10.173622234070915,-143.02240490674595
+recent_reference,training_mean,physical_fruit,variety:Totapuri,26,2.58163603663445,2.1410841315511884,-0.4089443196475482
+recent_reference,training_mean,physical_fruit,variety:White guava,6,7.330830438785263,7.315007491202103,-502.53118203584285
+recent_reference,fruit_type_mean,subsample,overall,153,4.56316111356342,3.8210413227087754,0.5396611076877089
+recent_reference,fruit_type_mean,subsample,fruit_type:Guava,37,1.419771684933413,1.2437544687544684,-0.13051478976338537
+recent_reference,fruit_type_mean,subsample,fruit_type:Mango,116,5.178911490040464,4.643106957159718,-0.019237589741340377
+recent_reference,fruit_type_mean,subsample,variety:Neelam,54,5.598986435695357,5.112482098194402,-3.0684587607038374
+recent_reference,fruit_type_mean,subsample,variety:Red guava,12,1.01639303888263,0.9220670995670996,-1.0558304666449096
+recent_reference,fruit_type_mean,subsample,variety:Thai guava,11,1.5933098894786955,1.301315536315537,-2.213800009135636
+recent_reference,fruit_type_mean,subsample,variety:Totapuri,62,4.783073917017766,4.23429635045209,-3.5511703214198898
+recent_reference,fruit_type_mean,subsample,variety:White guava,14,1.5643609472205977,1.4742599464028028,-7.856280168852086
+recent_reference,fruit_type_mean,physical_fruit,overall,69,4.520053405181253,3.800467613314615,0.5519335152997171
+recent_reference,fruit_type_mean,physical_fruit,fruit_type:Guava,16,1.3419737769887354,1.2013988095238095,-0.1259868958285455
+recent_reference,fruit_type_mean,physical_fruit,fruit_type:Mango,53,5.10441284173977,4.585092157855236,-0.027136113880837254
+recent_reference,fruit_type_mean,physical_fruit,variety:Neelam,27,5.478449195582823,5.015878473292904,-3.7116472449694493
+recent_reference,fruit_type_mean,physical_fruit,variety:Red guava,6,1.0011101218925589,0.9220670995670996,-1.1248511861958996
+recent_reference,fruit_type_mean,physical_fruit,variety:Thai guava,4,1.499658301996067,1.2002248677248688,-2.1095552296059377
+recent_reference,fruit_type_mean,physical_fruit,variety:Totapuri,26,4.684486111833282,4.137737137977656,-3.6390356775085246
+recent_reference,fruit_type_mean,physical_fruit,variety:White guava,6,1.516853593357496,1.4815131473464798,-20.557944559653592
+recent_reference,variety_mean,subsample,overall,153,2.257358167036127,1.683198730898731,0.8873458986179809
+recent_reference,variety_mean,subsample,fruit_type:Guava,37,0.8171509697628596,0.7299529074529078,0.6255068933751122
+recent_reference,variety_mean,subsample,fruit_type:Mango,116,2.55108269890611,1.9872512780323124,0.7526866675267591
+recent_reference,variety_mean,subsample,variety:Neelam,54,2.8425997595279004,2.175469696969697,-0.04867886994613979
+recent_reference,variety_mean,subsample,variety:Red guava,12,0.8253850111715544,0.7183333333333337,-0.35574212271973504
+recent_reference,variety_mean,subsample,variety:Thai guava,11,1.043721458207712,0.9890151515151518,-0.37907399415265863
+recent_reference,variety_mean,subsample,variety:Totapuri,62,2.266838417329659,1.823319106699752,-0.022233318787932443
+recent_reference,variety_mean,subsample,variety:White guava,14,0.5699747405221799,0.5363636363636367,-0.17567865855487264
+recent_reference,variety_mean,physical_fruit,overall,69,2.140428281255186,1.5891416449894709,0.8995253067362818
+recent_reference,variety_mean,physical_fruit,fruit_type:Guava,16,0.7443028174310169,0.6570091540404044,0.6536265438393466
+recent_reference,variety_mean,physical_fruit,fruit_type:Mango,53,2.4077512632926243,1.8705401328231515,0.7714613525549932
+recent_reference,variety_mean,physical_fruit,variety:Neelam,27,2.597138786116283,1.9905521885521884,-0.05888258817021619
+recent_reference,variety_mean,physical_fruit,variety:Red guava,6,0.8064905971760206,0.7183333333333337,-0.3789973498233219
+recent_reference,variety_mean,physical_fruit,variety:Thai guava,4,1.0005141907206188,0.992708333333334,-0.3840766701073002
+recent_reference,variety_mean,physical_fruit,variety:Totapuri,26,2.193842774716626,1.7459122287968443,-0.01745404096816361
+recent_reference,variety_mean,physical_fruit,variety:White guava,6,0.39939743390067206,0.37188552188552215,-0.49461921650917007
+recent_reference,extra_trees,subsample,overall,153,3.405030895091642,2.6518791297663835,0.7436766466042268
+recent_reference,extra_trees,subsample,fruit_type:Guava,37,2.449842058432938,1.8755371621621701,-2.366009982189297
+recent_reference,extra_trees,subsample,fruit_type:Mango,116,3.6576020851617104,2.8995054470194512,0.49161659309678307
+recent_reference,extra_trees,subsample,variety:Neelam,54,4.147392161416405,3.3467502577527917,-1.2323448899193545
+recent_reference,extra_trees,subsample,variety:Red guava,12,2.870399864720161,2.264622916666685,-15.396408723155258
+recent_reference,extra_trees,subsample,variety:Thai guava,11,2.9564106124542078,2.4774272727272844,-10.064909069274483
+recent_reference,extra_trees,subsample,variety:Totapuri,62,3.1699384739138963,2.5099696441226715,-0.9989897614879717
+recent_reference,extra_trees,subsample,variety:White guava,14,1.3900031015510057,1.0691214285714243,-5.992121306776166
+recent_reference,extra_trees,physical_fruit,overall,69,3.0346018370589487,2.4151185729316986,0.7980430698570683
+recent_reference,extra_trees,physical_fruit,fruit_type:Guava,16,2.158260934399981,1.6713307291666772,-1.9124144483802525
+recent_reference,extra_trees,physical_fruit,fruit_type:Mango,53,3.253092372575331,2.639658299351328,0.5828145005877942
+recent_reference,extra_trees,physical_fruit,variety:Neelam,27,3.716690632538233,3.1021118549750146,-1.1685543784072485
+recent_reference,extra_trees,physical_fruit,variety:Red guava,6,2.4775208487655163,1.9609729166666907,-12.013659836186141
+recent_reference,extra_trees,physical_fruit,variety:Thai guava,4,2.747187378196146,2.424281250000014,-9.434946039919438
+recent_reference,extra_trees,physical_fruit,variety:Totapuri,26,2.688336769289646,2.1594180685113455,-0.5278163215874758
+recent_reference,extra_trees,physical_fruit,variety:White guava,6,1.1189751915052732,0.8797215277777726,-10.731699689478921

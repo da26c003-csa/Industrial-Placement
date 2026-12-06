@@ -1,0 +1,16 @@
+scenario,fold,training_samples,validation_samples,training_fruits,validation_fruits,spectral_features,excluded_channels,excluded_fruits,max_features,max_depth,min_samples_leaf,inner_cv_rmse
+control_all_18_channels,1,354,88,171,42,18,,,0.7,15.0,2,1.7375462034013824
+control_all_18_channels,2,354,88,171,42,18,,,1.0,,2,1.6818323133479776
+control_all_18_channels,3,353,89,170,43,18,,,1.0,15.0,1,1.7639843318904334
+control_all_18_channels,4,353,89,170,43,18,,,1.0,,1,1.7377638439079388
+control_all_18_channels,5,354,88,170,43,18,,,0.7,,1,1.7395257116358236
+exclude_channel_D,1,354,88,171,42,17,D,,1.0,15.0,2,1.7450050504546186
+exclude_channel_D,2,354,88,171,42,17,D,,1.0,,2,1.7037775346356547
+exclude_channel_D,3,353,89,170,43,17,D,,1.0,15.0,1,1.7756346950807758
+exclude_channel_D,4,353,89,170,43,17,D,,0.7,15.0,1,1.752967099123817
+exclude_channel_D,5,354,88,170,43,17,D,,sqrt,,1,1.742831867956667
+exclude_Guava_0160,1,352,88,170,42,18,,Guava_0160,1.0,15.0,4,1.7540936246168808
+exclude_Guava_0160,2,352,88,170,42,18,,Guava_0160,1.0,15.0,4,1.6734183555818245
+exclude_Guava_0160,3,353,87,170,42,18,,Guava_0160,1.0,15.0,1,1.7639843318904331
+exclude_Guava_0160,4,351,89,169,43,18,,Guava_0160,0.7,15.0,1,1.7191101969363545
+exclude_Guava_0160,5,352,88,169,43,18,,Guava_0160,0.7,15.0,1,1.7442378755872288

@@ -1,0 +1,16 @@
+dataset,fold,selected_components,inner_cv_rmse
+raw_intensity,1,14,3.7147830560214867
+raw_intensity,2,10,3.7647921211296467
+raw_intensity,3,15,3.6189024596335915
+raw_intensity,4,14,3.5670431822730824
+raw_intensity,5,15,3.4733334058152328
+white_referenced,1,13,3.3434062429015077
+white_referenced,2,10,3.6058466782576986
+white_referenced,3,12,3.205113234182292
+white_referenced,4,10,3.5880110403273076
+white_referenced,5,11,3.5405728785616204
+recent_reference,1,14,3.2602453639848337
+recent_reference,2,14,2.860000396258129
+recent_reference,3,12,2.9768561116712764
+recent_reference,4,11,3.318360973905987
+recent_reference,5,12,3.5359038057663317

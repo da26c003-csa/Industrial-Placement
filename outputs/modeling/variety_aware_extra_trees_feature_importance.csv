@@ -1,0 +1,380 @@
+dataset,fold,feature,importance
+raw_intensity,1,categories__fruit_type_Guava,0.012585032210850347
+raw_intensity,1,categories__fruit_type_Mango,0.010473870123447622
+raw_intensity,1,categories__harmonised_variety_Indian,0.04334112328921199
+raw_intensity,1,categories__harmonised_variety_Neelam,0.008413980103027609
+raw_intensity,1,categories__harmonised_variety_Red guava,0.011273160975150147
+raw_intensity,1,categories__harmonised_variety_Thai guava,0.001803677955495233
+raw_intensity,1,categories__harmonised_variety_Totapuri,0.03284587763224112
+raw_intensity,1,categories__harmonised_variety_White guava,0.014862982966894537
+raw_intensity,1,spectra__mean_A,0.05407500379634097
+raw_intensity,1,spectra__mean_B,0.038110543560848635
+raw_intensity,1,spectra__mean_C,0.04246281826829479
+raw_intensity,1,spectra__mean_D,0.041045420501607165
+raw_intensity,1,spectra__mean_E,0.038218719316950846
+raw_intensity,1,spectra__mean_F,0.040946417233735266
+raw_intensity,1,spectra__mean_G,0.04372665176373442
+raw_intensity,1,spectra__mean_H,0.036438742392593954
+raw_intensity,1,spectra__mean_R,0.0709000104953731
+raw_intensity,1,spectra__mean_I,0.05624839111730538
+raw_intensity,1,spectra__mean_S,0.07093994686886869
+raw_intensity,1,spectra__mean_J,0.04424991714209049
+raw_intensity,1,spectra__mean_T,0.0725203809438003
+raw_intensity,1,spectra__mean_U,0.06557907433923922
+raw_intensity,1,spectra__mean_V,0.0365195875082873
+raw_intensity,1,spectra__mean_W,0.037578136539538405
+raw_intensity,1,spectra__mean_K,0.03840012363860119
+raw_intensity,1,spectra__mean_L,0.0364404093164712
+raw_intensity,2,categories__fruit_type_Guava,0.009372418413004482
+raw_intensity,2,categories__fruit_type_Mango,0.009558826180694296
+raw_intensity,2,categories__harmonised_variety_Indian,0.04561742844738201
+raw_intensity,2,categories__harmonised_variety_Neelam,0.02644437174460013
+raw_intensity,2,categories__harmonised_variety_Red guava,0.017025330980878463
+raw_intensity,2,categories__harmonised_variety_Thai guava,0.00034649090168151236
+raw_intensity,2,categories__harmonised_variety_Totapuri,0.02327133708651135
+raw_intensity,2,categories__harmonised_variety_White guava,0.01717951956392787
+raw_intensity,2,spectra__mean_A,0.04405873012396551
+raw_intensity,2,spectra__mean_B,0.03558196349860275
+raw_intensity,2,spectra__mean_C,0.03841049972796789
+raw_intensity,2,spectra__mean_D,0.04668923045273907
+raw_intensity,2,spectra__mean_E,0.039947549531011636
+raw_intensity,2,spectra__mean_F,0.03807235717607188
+raw_intensity,2,spectra__mean_G,0.04733099967630509
+raw_intensity,2,spectra__mean_H,0.04201829816490482
+raw_intensity,2,spectra__mean_R,0.0612591199951462
+raw_intensity,2,spectra__mean_I,0.05484650225393622
+raw_intensity,2,spectra__mean_S,0.06246087687515635
+raw_intensity,2,spectra__mean_J,0.058344722303636576
+raw_intensity,2,spectra__mean_T,0.0653984052009648
+raw_intensity,2,spectra__mean_U,0.062010918258390606
+raw_intensity,2,spectra__mean_V,0.0322790036974216
+raw_intensity,2,spectra__mean_W,0.031936144711003984
+raw_intensity,2,spectra__mean_K,0.05091987618477605
+raw_intensity,2,spectra__mean_L,0.039619078849319006
+raw_intensity,3,categories__fruit_type_Guava,0.012302510964974492
+raw_intensity,3,categories__fruit_type_Mango,0.01051281362802228
+raw_intensity,3,categories__harmonised_variety_Neelam,0.035572016468226
+raw_intensity,3,categories__harmonised_variety_Red guava,0.010310181879393452
+raw_intensity,3,categories__harmonised_variety_Thai guava,0.0002238337321886532
+raw_intensity,3,categories__harmonised_variety_Totapuri,0.021842568687328347
+raw_intensity,3,categories__harmonised_variety_White guava,0.01327582536046833
+raw_intensity,3,spectra__mean_A,0.0548384191616013
+raw_intensity,3,spectra__mean_B,0.03847397225080794
+raw_intensity,3,spectra__mean_C,0.04371894027573347
+raw_intensity,3,spectra__mean_D,0.0409294337631644
+raw_intensity,3,spectra__mean_E,0.03579175591027155
+raw_intensity,3,spectra__mean_F,0.03770081899958248
+raw_intensity,3,spectra__mean_G,0.04129462569690345
+raw_intensity,3,spectra__mean_H,0.04087426712988226
+raw_intensity,3,spectra__mean_R,0.058120908118712185
+raw_intensity,3,spectra__mean_I,0.06199775629608942
+raw_intensity,3,spectra__mean_S,0.06936695394696228
+raw_intensity,3,spectra__mean_J,0.057405067109364195
+raw_intensity,3,spectra__mean_T,0.06882279023324316
+raw_intensity,3,spectra__mean_U,0.06806167929512262
+raw_intensity,3,spectra__mean_V,0.039900630910613244
+raw_intensity,3,spectra__mean_W,0.039938703413786
+raw_intensity,3,spectra__mean_K,0.04778248156618577
+raw_intensity,3,spectra__mean_L,0.05094104520137269
+raw_intensity,4,categories__fruit_type_Guava,0.01120527987186732
+raw_intensity,4,categories__fruit_type_Mango,0.01295272085510578
+raw_intensity,4,categories__harmonised_variety_Indian,0.03592180803891777
+raw_intensity,4,categories__harmonised_variety_Neelam,0.029909397300129575
+raw_intensity,4,categories__harmonised_variety_Red guava,0.010013853204474522
+raw_intensity,4,categories__harmonised_variety_Thai guava,0.000735659113174127
+raw_intensity,4,categories__harmonised_variety_Totapuri,0.015968289806589566
+raw_intensity,4,categories__harmonised_variety_White guava,0.015613668973990781
+raw_intensity,4,spectra__mean_A,0.05211997366787767
+raw_intensity,4,spectra__mean_B,0.03824310788652498
+raw_intensity,4,spectra__mean_C,0.04605271747911467
+raw_intensity,4,spectra__mean_D,0.045058419601086724
+raw_intensity,4,spectra__mean_E,0.04061078531375005
+raw_intensity,4,spectra__mean_F,0.03956208415688207
+raw_intensity,4,spectra__mean_G,0.044621396378073955
+raw_intensity,4,spectra__mean_H,0.04480219196081181
+raw_intensity,4,spectra__mean_R,0.05365702859295462
+raw_intensity,4,spectra__mean_I,0.05704590433745091
+raw_intensity,4,spectra__mean_S,0.05863075776583495
+raw_intensity,4,spectra__mean_J,0.050989719943018395
+raw_intensity,4,spectra__mean_T,0.05313932558612145
+raw_intensity,4,spectra__mean_U,0.05634616662075279
+raw_intensity,4,spectra__mean_V,0.043404871813028816
+raw_intensity,4,spectra__mean_W,0.04621186106285941
+raw_intensity,4,spectra__mean_K,0.04536522754336996
+raw_intensity,4,spectra__mean_L,0.05181778312623731
+raw_intensity,5,categories__fruit_type_Guava,0.015472910651653042
+raw_intensity,5,categories__fruit_type_Mango,0.014715521023617954
+raw_intensity,5,categories__harmonised_variety_Indian,0.030163362757026108
+raw_intensity,5,categories__harmonised_variety_Neelam,0.023868670872381606
+raw_intensity,5,categories__harmonised_variety_Red guava,0.009282778575247789
+raw_intensity,5,categories__harmonised_variety_Thai guava,0.0006408757737788054
+raw_intensity,5,categories__harmonised_variety_Totapuri,0.02302902883914357
+raw_intensity,5,categories__harmonised_variety_White guava,0.01236048600883701
+raw_intensity,5,spectra__mean_A,0.05252056080711045
+raw_intensity,5,spectra__mean_B,0.045611327028866486
+raw_intensity,5,spectra__mean_C,0.04258830110897075
+raw_intensity,5,spectra__mean_D,0.039336538103348265
+raw_intensity,5,spectra__mean_E,0.03430155640055201
+raw_intensity,5,spectra__mean_F,0.03637088487084093
+raw_intensity,5,spectra__mean_G,0.04255508673565886
+raw_intensity,5,spectra__mean_H,0.039708734461022126
+raw_intensity,5,spectra__mean_R,0.058031444227085366
+raw_intensity,5,spectra__mean_I,0.051581754483409
+raw_intensity,5,spectra__mean_S,0.07012413630108431
+raw_intensity,5,spectra__mean_J,0.05404964804720178
+raw_intensity,5,spectra__mean_T,0.06377998912397985
+raw_intensity,5,spectra__mean_U,0.05645657188987804
+raw_intensity,5,spectra__mean_V,0.039247048286057816
+raw_intensity,5,spectra__mean_W,0.04407768450874004
+raw_intensity,5,spectra__mean_K,0.04603822955154156
+raw_intensity,5,spectra__mean_L,0.05408686956296648
+white_referenced,1,categories__fruit_type_Guava,0.015508540662755161
+white_referenced,1,categories__fruit_type_Mango,0.016144458889980465
+white_referenced,1,categories__harmonised_variety_Neelam,0.009285941302689778
+white_referenced,1,categories__harmonised_variety_Red guava,0.015118336541220523
+white_referenced,1,categories__harmonised_variety_Thai guava,0.00021974960503822765
+white_referenced,1,categories__harmonised_variety_Totapuri,0.037840662085804666
+white_referenced,1,categories__harmonised_variety_White guava,0.02195321458604889
+white_referenced,1,spectra__od_A,0.09047913916572939
+white_referenced,1,spectra__od_B,0.04889567206996575
+white_referenced,1,spectra__od_C,0.044991159951619154
+white_referenced,1,spectra__od_D,0.03963001060812175
+white_referenced,1,spectra__od_E,0.04091667948673484
+white_referenced,1,spectra__od_F,0.035672797711724935
+white_referenced,1,spectra__od_G,0.04666362560415635
+white_referenced,1,spectra__od_H,0.040065741764207095
+white_referenced,1,spectra__od_R,0.05672878633116449
+white_referenced,1,spectra__od_I,0.06549065637678939
+white_referenced,1,spectra__od_S,0.07517669461072715
+white_referenced,1,spectra__od_J,0.051890838622021866
+white_referenced,1,spectra__od_T,0.05713421365795695
+white_referenced,1,spectra__od_U,0.04733764344887409
+white_referenced,1,spectra__od_V,0.038555600035246086
+white_referenced,1,spectra__od_W,0.03524724638381914
+white_referenced,1,spectra__od_K,0.03137547367427973
+white_referenced,1,spectra__od_L,0.037677116823324225
+white_referenced,2,categories__fruit_type_Guava,0.010880838423066903
+white_referenced,2,categories__fruit_type_Mango,0.012811558513010336
+white_referenced,2,categories__harmonised_variety_Neelam,0.016773161251252805
+white_referenced,2,categories__harmonised_variety_Red guava,0.025833851032142783
+white_referenced,2,categories__harmonised_variety_Thai guava,0.00045801308586559134
+white_referenced,2,categories__harmonised_variety_Totapuri,0.014420633449930225
+white_referenced,2,categories__harmonised_variety_White guava,0.02117161468062569
+white_referenced,2,spectra__od_A,0.07248527939266311
+white_referenced,2,spectra__od_B,0.0403204904830157
+white_referenced,2,spectra__od_C,0.04045361599508069
+white_referenced,2,spectra__od_D,0.04541604563801659
+white_referenced,2,spectra__od_E,0.04881876533363141
+white_referenced,2,spectra__od_F,0.033421304420875805
+white_referenced,2,spectra__od_G,0.0482950218436062
+white_referenced,2,spectra__od_H,0.044432953177495245
+white_referenced,2,spectra__od_R,0.05866115013429335
+white_referenced,2,spectra__od_I,0.062213584804557395
+white_referenced,2,spectra__od_S,0.07473095498960108
+white_referenced,2,spectra__od_J,0.078788563613502
+white_referenced,2,spectra__od_T,0.05348333596605271
+white_referenced,2,spectra__od_U,0.03864131077185225
+white_referenced,2,spectra__od_V,0.03137346943355876
+white_referenced,2,spectra__od_W,0.03541126853252766
+white_referenced,2,spectra__od_K,0.041218828853405325
+white_referenced,2,spectra__od_L,0.049484386180370404
+white_referenced,3,categories__fruit_type_Guava,0.009952883989877462
+white_referenced,3,categories__fruit_type_Mango,0.011566132843972383
+white_referenced,3,categories__harmonised_variety_Neelam,0.03424662575887426
+white_referenced,3,categories__harmonised_variety_Red guava,0.009877801145886234
+white_referenced,3,categories__harmonised_variety_Thai guava,0.00035551268536020505
+white_referenced,3,categories__harmonised_variety_Totapuri,0.025721477382236322
+white_referenced,3,categories__harmonised_variety_White guava,0.013653808251869294
+white_referenced,3,spectra__od_A,0.06365960205909257
+white_referenced,3,spectra__od_B,0.04434047487384408
+white_referenced,3,spectra__od_C,0.047970855242577166
+white_referenced,3,spectra__od_D,0.04032920378524109
+white_referenced,3,spectra__od_E,0.03978311331928178
+white_referenced,3,spectra__od_F,0.03928198951704745
+white_referenced,3,spectra__od_G,0.03918368674878851
+white_referenced,3,spectra__od_H,0.03965893783012656
+white_referenced,3,spectra__od_R,0.053221668923480674
+white_referenced,3,spectra__od_I,0.06886631600173693
+white_referenced,3,spectra__od_S,0.0654677026174458
+white_referenced,3,spectra__od_J,0.05986116674568094
+white_referenced,3,spectra__od_T,0.05977029057540207
+white_referenced,3,spectra__od_U,0.05289244642931852
+white_referenced,3,spectra__od_V,0.04004121748317298
+white_referenced,3,spectra__od_W,0.046352806664705835
+white_referenced,3,spectra__od_K,0.04360239447485264
+white_referenced,3,spectra__od_L,0.05034188465012826
+white_referenced,4,categories__fruit_type_Guava,0.010623642697998925
+white_referenced,4,categories__fruit_type_Mango,0.011934224003302775
+white_referenced,4,categories__harmonised_variety_Neelam,0.03415153398920226
+white_referenced,4,categories__harmonised_variety_Red guava,0.010218415557709044
+white_referenced,4,categories__harmonised_variety_Thai guava,0.0012177385962609218
+white_referenced,4,categories__harmonised_variety_Totapuri,0.017450651625389245
+white_referenced,4,categories__harmonised_variety_White guava,0.018232593752594277
+white_referenced,4,spectra__od_A,0.07186712850523454
+white_referenced,4,spectra__od_B,0.04776357063629984
+white_referenced,4,spectra__od_C,0.0496480596045061
+white_referenced,4,spectra__od_D,0.04709668925781437
+white_referenced,4,spectra__od_E,0.046357019139059964
+white_referenced,4,spectra__od_F,0.04369776026887182
+white_referenced,4,spectra__od_G,0.04474673011156691
+white_referenced,4,spectra__od_H,0.042984200811459566
+white_referenced,4,spectra__od_R,0.054490854716690455
+white_referenced,4,spectra__od_I,0.058112040910737545
+white_referenced,4,spectra__od_S,0.05788005120131753
+white_referenced,4,spectra__od_J,0.056090226821002835
+white_referenced,4,spectra__od_T,0.04578134175243674
+white_referenced,4,spectra__od_U,0.04383230796493275
+white_referenced,4,spectra__od_V,0.039845094623092846
+white_referenced,4,spectra__od_W,0.04581095898052756
+white_referenced,4,spectra__od_K,0.0440667667566182
+white_referenced,4,spectra__od_L,0.056100397715373056
+white_referenced,5,categories__fruit_type_Guava,0.0156496952141624
+white_referenced,5,categories__fruit_type_Mango,0.018038041390948535
+white_referenced,5,categories__harmonised_variety_Neelam,0.024618536127212036
+white_referenced,5,categories__harmonised_variety_Red guava,0.009871623761368624
+white_referenced,5,categories__harmonised_variety_Thai guava,0.0009109907165409427
+white_referenced,5,categories__harmonised_variety_Totapuri,0.022802248660661585
+white_referenced,5,categories__harmonised_variety_White guava,0.012326809084141221
+white_referenced,5,spectra__od_A,0.06609799280124153
+white_referenced,5,spectra__od_B,0.042323776037968386
+white_referenced,5,spectra__od_C,0.047399330330557925
+white_referenced,5,spectra__od_D,0.04099834417033354
+white_referenced,5,spectra__od_E,0.036992439889003366
+white_referenced,5,spectra__od_F,0.036433666742283516
+white_referenced,5,spectra__od_G,0.04086452758326433
+white_referenced,5,spectra__od_H,0.03993025951224086
+white_referenced,5,spectra__od_R,0.060912387593113806
+white_referenced,5,spectra__od_I,0.05467942735354911
+white_referenced,5,spectra__od_S,0.07055471499255701
+white_referenced,5,spectra__od_J,0.059645077630563516
+white_referenced,5,spectra__od_T,0.0567671022068451
+white_referenced,5,spectra__od_U,0.04960980940400276
+white_referenced,5,spectra__od_V,0.041786901174845986
+white_referenced,5,spectra__od_W,0.0493774718304562
+white_referenced,5,spectra__od_K,0.04820713532260743
+white_referenced,5,spectra__od_L,0.05320169046953034
+recent_reference,1,categories__fruit_type_Guava,0.011694491534905076
+recent_reference,1,categories__fruit_type_Mango,0.011309845609685239
+recent_reference,1,categories__harmonised_variety_Neelam,0.03462589496866517
+recent_reference,1,categories__harmonised_variety_Red guava,0.0016166253793942983
+recent_reference,1,categories__harmonised_variety_Thai guava,0.0020369267628544763
+recent_reference,1,categories__harmonised_variety_Totapuri,0.05199126665115306
+recent_reference,1,categories__harmonised_variety_White guava,0.0032253237122279476
+recent_reference,1,spectra__od_A,0.0377102785120504
+recent_reference,1,spectra__od_B,0.04694784044888545
+recent_reference,1,spectra__od_C,0.053314788179251185
+recent_reference,1,spectra__od_D,0.03743863539907627
+recent_reference,1,spectra__od_E,0.02933303956248977
+recent_reference,1,spectra__od_F,0.0403001746525511
+recent_reference,1,spectra__od_G,0.042116531805079065
+recent_reference,1,spectra__od_H,0.041521878863247874
+recent_reference,1,spectra__od_R,0.06081099430116739
+recent_reference,1,spectra__od_I,0.04899809703045812
+recent_reference,1,spectra__od_S,0.07331509851435851
+recent_reference,1,spectra__od_J,0.04550515211419536
+recent_reference,1,spectra__od_T,0.0624358846961535
+recent_reference,1,spectra__od_U,0.056515957397038165
+recent_reference,1,spectra__od_V,0.061241977088090975
+recent_reference,1,spectra__od_W,0.06039621611758841
+recent_reference,1,spectra__od_K,0.04096514978695708
+recent_reference,1,spectra__od_L,0.04463193091247612
+recent_reference,2,categories__fruit_type_Guava,0.009598660133638331
+recent_reference,2,categories__fruit_type_Mango,0.009654342698973297
+recent_reference,2,categories__harmonised_variety_Neelam,0.026738685891614745
+recent_reference,2,categories__harmonised_variety_Red guava,0.0018139852671158084
+recent_reference,2,categories__harmonised_variety_Thai guava,0.0009068516847831428
+recent_reference,2,categories__harmonised_variety_Totapuri,0.030013132692397537
+recent_reference,2,categories__harmonised_variety_White guava,0.0019557750222110133
+recent_reference,2,spectra__od_A,0.03128849982189976
+recent_reference,2,spectra__od_B,0.029743581365495146
+recent_reference,2,spectra__od_C,0.03652932195057569
+recent_reference,2,spectra__od_D,0.028229765145934647
+recent_reference,2,spectra__od_E,0.03216253281669458
+recent_reference,2,spectra__od_F,0.03315388253885603
+recent_reference,2,spectra__od_G,0.0656380527984816
+recent_reference,2,spectra__od_H,0.06256196866084507
+recent_reference,2,spectra__od_R,0.060678959013011055
+recent_reference,2,spectra__od_I,0.05509616093759695
+recent_reference,2,spectra__od_S,0.07136956314631121
+recent_reference,2,spectra__od_J,0.04863195976578401
+recent_reference,2,spectra__od_T,0.046447055177648036
+recent_reference,2,spectra__od_U,0.038702357679481214
+recent_reference,2,spectra__od_V,0.04849035409056839
+recent_reference,2,spectra__od_W,0.0735257898041413
+recent_reference,2,spectra__od_K,0.07229487619771718
+recent_reference,2,spectra__od_L,0.08477388569822424
+recent_reference,3,categories__fruit_type_Guava,0.005350061064610996
+recent_reference,3,categories__fruit_type_Mango,0.005287970138073929
+recent_reference,3,categories__harmonised_variety_Neelam,0.04098602975274151
+recent_reference,3,categories__harmonised_variety_Red guava,0.0015635721413912065
+recent_reference,3,categories__harmonised_variety_Thai guava,0.0034269681043422187
+recent_reference,3,categories__harmonised_variety_Totapuri,0.035661508159963384
+recent_reference,3,categories__harmonised_variety_White guava,0.0014324324948534288
+recent_reference,3,spectra__od_A,0.0469541985802538
+recent_reference,3,spectra__od_B,0.04829459227663825
+recent_reference,3,spectra__od_C,0.07625621352953181
+recent_reference,3,spectra__od_D,0.04472772529460857
+recent_reference,3,spectra__od_E,0.040893349756968574
+recent_reference,3,spectra__od_F,0.0432906500941777
+recent_reference,3,spectra__od_G,0.031247332875716037
+recent_reference,3,spectra__od_H,0.03219140697712364
+recent_reference,3,spectra__od_R,0.044501110327638024
+recent_reference,3,spectra__od_I,0.04945531741853181
+recent_reference,3,spectra__od_S,0.0570873146134877
+recent_reference,3,spectra__od_J,0.0521765875991429
+recent_reference,3,spectra__od_T,0.048164314826504934
+recent_reference,3,spectra__od_U,0.05261194849729322
+recent_reference,3,spectra__od_V,0.04468842198030925
+recent_reference,3,spectra__od_W,0.05884675795805484
+recent_reference,3,spectra__od_K,0.05759452725051278
+recent_reference,3,spectra__od_L,0.07730968828752963
+recent_reference,4,categories__fruit_type_Guava,0.005699245786899694
+recent_reference,4,categories__fruit_type_Mango,0.007022854364871387
+recent_reference,4,categories__harmonised_variety_Neelam,0.03412915136637601
+recent_reference,4,categories__harmonised_variety_Red guava,0.0017954530143047018
+recent_reference,4,categories__harmonised_variety_Thai guava,0.0017586106114207912
+recent_reference,4,categories__harmonised_variety_Totapuri,0.02323505699468882
+recent_reference,4,categories__harmonised_variety_White guava,0.0020048430089297333
+recent_reference,4,spectra__od_A,0.044122148674626355
+recent_reference,4,spectra__od_B,0.044755700751073664
+recent_reference,4,spectra__od_C,0.05456277090032548
+recent_reference,4,spectra__od_D,0.047534666645433835
+recent_reference,4,spectra__od_E,0.04489980743123304
+recent_reference,4,spectra__od_F,0.049791116107271
+recent_reference,4,spectra__od_G,0.04448726747168983
+recent_reference,4,spectra__od_H,0.0402582793597705
+recent_reference,4,spectra__od_R,0.05831892371596736
+recent_reference,4,spectra__od_I,0.053595786196269125
+recent_reference,4,spectra__od_S,0.07470040297742181
+recent_reference,4,spectra__od_J,0.052481735794222606
+recent_reference,4,spectra__od_T,0.04821845743759387
+recent_reference,4,spectra__od_U,0.051489564538317906
+recent_reference,4,spectra__od_V,0.05045232238627213
+recent_reference,4,spectra__od_W,0.06275425470250114
+recent_reference,4,spectra__od_K,0.04342144034873147
+recent_reference,4,spectra__od_L,0.058510139413787854
+recent_reference,5,categories__fruit_type_Guava,0.008123014830482665
+recent_reference,5,categories__fruit_type_Mango,0.00646785581873325
+recent_reference,5,categories__harmonised_variety_Neelam,0.0326101879987561
+recent_reference,5,categories__harmonised_variety_Red guava,0.0015516116825108831
+recent_reference,5,categories__harmonised_variety_Thai guava,0.0020229327937142123
+recent_reference,5,categories__harmonised_variety_Totapuri,0.02487086418881996
+recent_reference,5,categories__harmonised_variety_White guava,0.001008258976776984
+recent_reference,5,spectra__od_A,0.046784840721709416
+recent_reference,5,spectra__od_B,0.047145666454686985
+recent_reference,5,spectra__od_C,0.05475205372500666
+recent_reference,5,spectra__od_D,0.04467463957020138
+recent_reference,5,spectra__od_E,0.03724543120561699
+recent_reference,5,spectra__od_F,0.039372898842311946
+recent_reference,5,spectra__od_G,0.036310116135663796
+recent_reference,5,spectra__od_H,0.03632726771904618
+recent_reference,5,spectra__od_R,0.07358166410877523
+recent_reference,5,spectra__od_I,0.04695418185035885
+recent_reference,5,spectra__od_S,0.08096301804610535
+recent_reference,5,spectra__od_J,0.04836969929762487
+recent_reference,5,spectra__od_T,0.045069659861015895
+recent_reference,5,spectra__od_U,0.0442001837831666
+recent_reference,5,spectra__od_V,0.042628848684206896
+recent_reference,5,spectra__od_W,0.0585727723775591
+recent_reference,5,spectra__od_K,0.059945326814418866
+recent_reference,5,spectra__od_L,0.08044700451273087

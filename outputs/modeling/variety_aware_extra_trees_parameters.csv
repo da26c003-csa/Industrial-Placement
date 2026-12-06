@@ -1,0 +1,16 @@
+dataset,fold,max_features,max_depth,min_samples_leaf,inner_cv_rmse
+raw_intensity,1,0.7,15.0,2,1.7375462034013824
+raw_intensity,2,1.0,,2,1.6818323133479773
+raw_intensity,3,1.0,15.0,1,1.7639843318904334
+raw_intensity,4,1.0,,1,1.7377638439079388
+raw_intensity,5,0.7,,1,1.7395257116358236
+white_referenced,1,0.7,,4,1.7761049269907756
+white_referenced,2,1.0,15.0,4,1.68173569351782
+white_referenced,3,1.0,15.0,1,1.7496428442102463
+white_referenced,4,1.0,15.0,1,1.7253985751128211
+white_referenced,5,0.7,15.0,1,1.6981931218567903
+recent_reference,1,sqrt,,4,2.186139217946513
+recent_reference,2,sqrt,,4,2.0271030657120614
+recent_reference,3,1.0,,1,2.0783289197562453
+recent_reference,4,0.7,,1,2.155628262884799
+recent_reference,5,1.0,,1,2.1214918785521872
