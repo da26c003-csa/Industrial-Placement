@@ -1,0 +1,367 @@
+configuration,model,fold,scope,physical_fruits,rmse,mae,r2
+shared_top_18,shared_variety_mean_baseline,all,overall,213,1.834073337214027,1.3785760243099032,0.8860172226804854
+shared_top_18,shared_variety_mean_baseline,all,fruit_type:Guava,160,1.5992959791059014,1.21561291336489,0.46580780968016466
+shared_top_18,shared_variety_mean_baseline,all,fruit_type:Mango,53,2.4077512632926243,1.8705401328231515,0.7714613525549932
+shared_top_18,shared_variety_mean_baseline,all,variety:Indian,1,4.864176245210729,4.864176245210729,
+shared_top_18,shared_variety_mean_baseline,all,variety:Neelam,27,2.597138786116283,1.9905521885521884,-0.05888258817021619
+shared_top_18,shared_variety_mean_baseline,all,variety:Red guava,67,1.098149093973393,0.9158245198261055,-0.020246174315319942
+shared_top_18,shared_variety_mean_baseline,all,variety:Thai guava,4,1.0005141907206188,0.992708333333334,-0.3840766701073002
+shared_top_18,shared_variety_mean_baseline,all,variety:Totapuri,26,2.193842774716626,1.7459122287968443,-0.01745404096816361
+shared_top_18,shared_variety_mean_baseline,all,variety:White guava,88,1.8487646043858763,1.4125319742214688,-0.017962354256826574
+shared_top_18,shared_variety_mean_baseline,1,overall,42,1.815893078490253,1.3208274518584864,0.8827373873169744
+shared_top_18,shared_variety_mean_baseline,1,fruit_type:Guava,32,1.3481357566782985,1.1288811063218391,0.629470355624297
+shared_top_18,shared_variety_mean_baseline,1,fruit_type:Mango,10,2.834335930257099,1.9350557575757577,0.6623403256636334
+shared_top_18,shared_variety_mean_baseline,1,variety:Neelam,5,3.8798088529639174,3.2308181818181816,-0.025508951437845262
+shared_top_18,shared_variety_mean_baseline,1,variety:Red guava,15,1.0930334954713063,0.8851111111111111,-0.0143485151503715
+shared_top_18,shared_variety_mean_baseline,1,variety:Thai guava,1,1.041666666666667,1.041666666666667,
+shared_top_18,shared_variety_mean_baseline,1,variety:Totapuri,5,1.0069774553362942,0.6392933333333339,-0.3971268156766692
+shared_top_18,shared_variety_mean_baseline,1,variety:White guava,16,1.564311705913507,1.3628663793103448,-0.05619915951570298
+shared_top_18,shared_variety_mean_baseline,2,overall,42,2.0591730483313317,1.5667532184126078,0.8451532556460857
+shared_top_18,shared_variety_mean_baseline,2,fruit_type:Guava,32,1.4740759906028738,1.1764331067423055,0.4025742541416869
+shared_top_18,shared_variety_mean_baseline,2,fruit_type:Mango,10,3.2947736215196226,2.815777575757575,0.6122728474504101
+shared_top_18,shared_variety_mean_baseline,2,variety:Neelam,5,3.236086428373141,2.7241818181818176,-0.03927508280661263
+shared_top_18,shared_variety_mean_baseline,2,variety:Red guava,14,1.161778992829317,0.9701058201058198,-0.11557377044438888
+shared_top_18,shared_variety_mean_baseline,2,variety:Thai guava,1,1.1125000000000016,1.1125000000000016,
+shared_top_18,shared_variety_mean_baseline,2,variety:Totapuri,5,3.352433602955057,2.907373333333333,-0.003982164865355964
+shared_top_18,shared_variety_mean_baseline,2,variety:White guava,17,1.7046462215297475,1.3501104667218997,-0.031741050866356035
+shared_top_18,shared_variety_mean_baseline,3,overall,43,1.6274866870376479,1.2813010299906127,0.89056706513419
+shared_top_18,shared_variety_mean_baseline,3,fruit_type:Guava,32,1.5220852508990554,1.1487061188983707,0.3900059389934202
+shared_top_18,shared_variety_mean_baseline,3,fruit_type:Mango,11,1.9011686132649956,1.6670316804407717,0.8196162435265729
+shared_top_18,shared_variety_mean_baseline,3,variety:Indian,1,4.864176245210729,4.864176245210729,
+shared_top_18,shared_variety_mean_baseline,3,variety:Neelam,5,1.9124930211075617,1.5241363636363636,-0.8907403043403195
+shared_top_18,shared_variety_mean_baseline,3,variety:Red guava,11,0.9707232951921189,0.8037480063795847,-0.03752445166082352
+shared_top_18,shared_variety_mean_baseline,3,variety:Thai guava,2,0.9168939112266178,0.9083333333333337,-0.018937799848497416
+shared_top_18,shared_variety_mean_baseline,3,variety:Totapuri,6,1.8916798212954264,1.7861111111111112,-0.1583639057047579
+shared_top_18,shared_variety_mean_baseline,3,variety:White guava,18,1.4611420960001302,1.1798069345941684,-0.15723896024389417
+shared_top_18,shared_variety_mean_baseline,4,overall,43,1.8825529247211372,1.4433609466083328,0.8896348739388213
+shared_top_18,shared_variety_mean_baseline,4,fruit_type:Guava,32,1.7692631838936814,1.293623753065553,0.4330341789662381
+shared_top_18,shared_variety_mean_baseline,4,fruit_type:Mango,11,2.17888391517645,1.8789600550964194,0.830951189605396
+shared_top_18,shared_variety_mean_baseline,4,variety:Neelam,5,2.1022690737069,1.7550454545454557,-1.0105100036868389
+shared_top_18,shared_variety_mean_baseline,4,variety:Red guava,14,1.2810748972366763,1.1058411214953272,-0.054046373433623396
+shared_top_18,shared_variety_mean_baseline,4,variety:Totapuri,6,2.240729419282885,1.9822222222222223,-0.011858040844071605
+shared_top_18,shared_variety_mean_baseline,4,variety:White guava,18,2.0708722042172356,1.4396769109535064,-0.001562582500418408
+shared_top_18,shared_variety_mean_baseline,5,overall,43,1.762833729316004,1.28367069843881,0.9106550648918061
+shared_top_18,shared_variety_mean_baseline,5,fruit_type:Guava,32,1.830664462573374,1.3304204817963814,0.42541736907879424
+shared_top_18,shared_variety_mean_baseline,5,fruit_type:Mango,11,1.5487068674830102,1.147671328671328,0.8953311419534288
+shared_top_18,shared_variety_mean_baseline,5,variety:Neelam,7,1.4195986354298482,1.0819999999999996,-0.529819043465666
+shared_top_18,shared_variety_mean_baseline,5,variety:Red guava,13,0.9046403998383598,0.7830069930069932,-0.003848657305973946
+shared_top_18,shared_variety_mean_baseline,5,variety:Totapuri,4,1.751899010736593,1.2625961538461525,-0.006215732644379246
+shared_top_18,shared_variety_mean_baseline,5,variety:White guava,19,2.2548634069457125,1.7049665530733313,-0.04625916992514667
+shared_top_18,shared_variety_aware_extra_trees,all,overall,213,1.7006907416323027,1.3115896360147252,0.9019931265060649
+shared_top_18,shared_variety_aware_extra_trees,all,fruit_type:Guava,160,1.428105541386878,1.1126869880337118,0.5740482052891822
+shared_top_18,shared_variety_aware_extra_trees,all,fruit_type:Mango,53,2.3381683959851545,1.9120504601083508,0.7844797976805122
+shared_top_18,shared_variety_aware_extra_trees,all,variety:Indian,1,4.292819710247816,4.292819710247816,
+shared_top_18,shared_variety_aware_extra_trees,all,variety:Neelam,27,2.4724153664697996,1.9740185931163967,0.040377639513955677
+shared_top_18,shared_variety_aware_extra_trees,all,variety:Red guava,67,1.0916243645719768,0.9334929792690029,-0.008158463755310263
+shared_top_18,shared_variety_aware_extra_trees,all,variety:Thai guava,4,1.2168545076099009,1.0042804162103627,-1.047344627066773
+shared_top_18,shared_variety_aware_extra_trees,all,variety:Totapuri,26,2.1900653980885973,1.8476989373692259,-0.013953335776598852
+shared_top_18,shared_variety_aware_extra_trees,all,variety:White guava,88,1.5887613023201814,1.2179084897645618,0.24822861980131128
+shared_top_18,shared_variety_aware_extra_trees,1,overall,42,1.690778332117114,1.2602585203462435,0.8983394706164369
+shared_top_18,shared_variety_aware_extra_trees,1,fruit_type:Guava,32,1.2375171190054415,1.002966667422493,0.6877818578957393
+shared_top_18,shared_variety_aware_extra_trees,1,fruit_type:Mango,10,2.6657149441823997,2.0835924497022447,0.7013214969152649
+shared_top_18,shared_variety_aware_extra_trees,1,variety:Neelam,5,3.4536819925722435,2.908842847987393,0.1873875186417221
+shared_top_18,shared_variety_aware_extra_trees,1,variety:Red guava,15,1.092460717095461,0.9104071987496543,-0.013285702951827627
+shared_top_18,shared_variety_aware_extra_trees,1,variety:Thai guava,1,1.308677331252647,1.308677331252647,
+shared_top_18,shared_variety_aware_extra_trees,1,variety:Totapuri,5,1.5113414642154719,1.258342051417096,-2.14717960702888
+shared_top_18,shared_variety_aware_extra_trees,1,variety:White guava,16,1.35535196538859,1.0706342528138943,0.20712740524234274
+shared_top_18,shared_variety_aware_extra_trees,2,overall,42,2.003783017185746,1.5369464112558864,0.8533717095511166
+shared_top_18,shared_variety_aware_extra_trees,2,fruit_type:Guava,32,1.5157456454152234,1.2069738647255575,0.36832040564791235
+shared_top_18,shared_variety_aware_extra_trees,2,fruit_type:Mango,10,3.0840984482885383,2.5928585601529397,0.6602718604582825
+shared_top_18,shared_variety_aware_extra_trees,2,variety:Neelam,5,2.9159978342529866,2.4225813923300508,0.15615110709392088
+shared_top_18,shared_variety_aware_extra_trees,2,variety:Red guava,14,1.2586084104097532,1.0789394065908204,-0.3092799427672115
+shared_top_18,shared_variety_aware_extra_trees,2,variety:Thai guava,1,1.9579671200895108,1.9579671200895108,
+shared_top_18,shared_variety_aware_extra_trees,2,variety:Totapuri,5,3.2434985907355403,2.763135727975829,0.06020516303779844
+shared_top_18,shared_variety_aware_extra_trees,2,variety:White guava,17,1.6717118471290378,1.268237932873932,0.007741036628559406
+shared_top_18,shared_variety_aware_extra_trees,3,overall,43,1.5993102213802546,1.2033359752906863,0.8943234605811903
+shared_top_18,shared_variety_aware_extra_trees,3,fruit_type:Guava,32,1.3641547978042055,1.0030510781254918,0.5100238273362867
+shared_top_18,shared_variety_aware_extra_trees,3,fruit_type:Mango,11,2.1412766142309723,1.7859829488621612,0.7711759315664094
+shared_top_18,shared_variety_aware_extra_trees,3,variety:Indian,1,4.292819710247816,4.292819710247816,
+shared_top_18,shared_variety_aware_extra_trees,3,variety:Neelam,5,2.468599718397214,1.9650752500349888,-2.1501665393315923
+shared_top_18,shared_variety_aware_extra_trees,3,variety:Red guava,11,0.9130449597037555,0.7852000533280787,0.0821076217180724
+shared_top_18,shared_variety_aware_extra_trees,3,variety:Thai guava,2,0.43397463639939543,0.3752386067496465,0.7717355959475619
+shared_top_18,shared_variety_aware_extra_trees,3,variety:Totapuri,6,1.8241800933032442,1.6367393645514712,-0.07717230383649087
+shared_top_18,shared_variety_aware_extra_trees,3,variety:White guava,18,1.32443394362142,1.0231742772033199,0.04917904278356311
+shared_top_18,shared_variety_aware_extra_trees,4,overall,43,1.664804225780937,1.3736327151787675,0.9136894639549048
+shared_top_18,shared_variety_aware_extra_trees,4,fruit_type:Guava,32,1.546246431397266,1.2301528012368972,0.566958599795726
+shared_top_18,shared_variety_aware_extra_trees,4,fruit_type:Mango,11,1.9695303290188437,1.7910288284642093,0.8618759579211274
+shared_top_18,shared_variety_aware_extra_trees,4,variety:Neelam,5,1.8620768065661502,1.5902515677205649,-0.577338184032685
+shared_top_18,shared_variety_aware_extra_trees,4,variety:Red guava,14,1.181155880506254,1.076760688176369,0.10396472174038318
+shared_top_18,shared_variety_aware_extra_trees,4,variety:Totapuri,6,2.0547869605070117,1.9583432124172464,0.14910816365509327
+shared_top_18,shared_variety_aware_extra_trees,4,variety:White guava,18,1.7791428625217554,1.349457778061752,0.2607469265089112
+shared_top_18,shared_variety_aware_extra_trees,5,overall,43,1.5112348302998726,1.187821666364198,0.9343384480056481
+shared_top_18,shared_variety_aware_extra_trees,5,fruit_type:Guava,32,1.4548874067403936,1.1202905286581202,0.6370943237885114
+shared_top_18,shared_variety_aware_extra_trees,5,fruit_type:Mango,11,1.664342756112253,1.3842758851455155,0.8791171813723963
+shared_top_18,shared_variety_aware_extra_trees,5,variety:Neelam,7,1.4680031483797689,1.2663923891111035,-0.6359231206073674
+shared_top_18,shared_variety_aware_extra_trees,5,variety:Red guava,13,0.9223203300874238,0.7746861320329896,-0.04346971314422121
+shared_top_18,shared_variety_aware_extra_trees,5,variety:Totapuri,4,1.9611968413755823,1.5905720032057364,-0.2610007326260424
+shared_top_18,shared_variety_aware_extra_trees,5,variety:White guava,19,1.7271141649177884,1.3567566947700513,0.38618020185078117
+guava_top_18,fruit_type_specific_extra_trees,all,overall,160,1.4302772451933476,1.0985655432069148,0.5727517402074805
+guava_top_18,fruit_type_specific_extra_trees,all,fruit_type:Guava,160,1.4302772451933476,1.0985655432069148,0.5727517402074805
+guava_top_18,fruit_type_specific_extra_trees,all,variety:Indian,1,4.353364507935488,4.353364507935488,
+guava_top_18,fruit_type_specific_extra_trees,all,variety:Red guava,67,1.1036893135853143,0.9486761233528705,-0.030566532800745394
+guava_top_18,fruit_type_specific_extra_trees,all,variety:Thai guava,4,1.323937944873103,1.0663430903752704,-1.4235327990587696
+guava_top_18,fruit_type_specific_extra_trees,all,variety:White guava,88,1.5801795556439346,1.177164202034403,0.2563281216050416
+guava_top_18,fruit_type_specific_extra_trees,1,overall,32,1.2302728986150986,0.9799773511837262,0.691426505654446
+guava_top_18,fruit_type_specific_extra_trees,1,fruit_type:Guava,32,1.2302728986150986,0.9799773511837262,0.691426505654446
+guava_top_18,fruit_type_specific_extra_trees,1,variety:Red guava,15,1.1145748764189551,0.9204049585784755,-0.05472382139343401
+guava_top_18,fruit_type_specific_extra_trees,1,variety:Thai guava,1,1.1073260534533604,1.1073260534533604,
+guava_top_18,fruit_type_specific_extra_trees,1,variety:White guava,16,1.3363653281923873,1.0278671753592965,0.22918594318822927
+guava_top_18,fruit_type_specific_extra_trees,2,overall,32,1.4956660403464983,1.1981843035527602,0.3849457055174714
+guava_top_18,fruit_type_specific_extra_trees,2,fruit_type:Guava,32,1.4956660403464983,1.1981843035527602,0.3849457055174714
+guava_top_18,fruit_type_specific_extra_trees,2,variety:Red guava,14,1.2644817304192173,1.1066657550923338,-0.321528013521716
+guava_top_18,fruit_type_specific_extra_trees,2,variety:Thai guava,1,2.2470343418526735,2.2470343418526735,
+guava_top_18,fruit_type_specific_extra_trees,2,variety:White guava,17,1.6115498742168846,1.2118554588554693,0.07787522304888106
+guava_top_18,fruit_type_specific_extra_trees,3,overall,32,1.3721417171123165,0.9989948216377411,0.5042695590636992
+guava_top_18,fruit_type_specific_extra_trees,3,fruit_type:Guava,32,1.3721417171123165,0.9989948216377411,0.5042695590636992
+guava_top_18,fruit_type_specific_extra_trees,3,variety:Indian,1,4.353364507935488,4.353364507935488,
+guava_top_18,fruit_type_specific_extra_trees,3,variety:Red guava,11,0.9541140819154565,0.8180045943365338,-0.0023238130800711243
+guava_top_18,fruit_type_specific_extra_trees,3,variety:Thai guava,2,0.6065939355851612,0.4555059830975239,0.5540300211499707
+guava_top_18,fruit_type_specific_extra_trees,3,variety:White guava,18,1.302718676463978,0.9836337378097393,0.08010254118253457
+guava_top_18,fruit_type_specific_extra_trees,4,overall,32,1.5038987708810891,1.1742786272820522,0.5903535397571856
+guava_top_18,fruit_type_specific_extra_trees,4,fruit_type:Guava,32,1.5038987708810891,1.1742786272820522,0.5903535397571856
+guava_top_18,fruit_type_specific_extra_trees,4,variety:Red guava,14,1.1691335854442502,1.0501375406994007,0.12211233069725902
+guava_top_18,fruit_type_specific_extra_trees,4,variety:White guava,18,1.7197955571206167,1.2708328057352256,0.3092432479499553
+guava_top_18,fruit_type_specific_extra_trees,5,overall,32,1.5275445251707727,1.1413926123782945,0.599942195133186
+guava_top_18,fruit_type_specific_extra_trees,5,fruit_type:Guava,32,1.5275445251707727,1.1413926123782945,0.599942195133186
+guava_top_18,fruit_type_specific_extra_trees,5,variety:Red guava,13,0.9383236082645702,0.8124560928599264,-0.07999456909237979
+guava_top_18,fruit_type_specific_extra_trees,5,variety:White guava,19,1.8241463371062974,1.3664544415224409,0.31527190000862226
+guava_top_12,fruit_type_specific_extra_trees,all,overall,160,1.442414849204605,1.1144383201719212,0.5654695521923543
+guava_top_12,fruit_type_specific_extra_trees,all,fruit_type:Guava,160,1.442414849204605,1.1144383201719212,0.5654695521923543
+guava_top_12,fruit_type_specific_extra_trees,all,variety:Indian,1,4.411893417828505,4.411893417828505,
+guava_top_12,fruit_type_specific_extra_trees,all,variety:Red guava,67,1.1330808345151795,0.95888326255843,-0.08618586600118139
+guava_top_12,fruit_type_specific_extra_trees,all,variety:Thai guava,4,1.3400545137715771,1.0745384050914362,-1.4828962613856218
+guava_top_12,fruit_type_specific_extra_trees,all,variety:White guava,88,1.5819380796395324,1.1972148363397537,0.2546719901607999
+guava_top_12,fruit_type_specific_extra_trees,1,overall,32,1.2765316231094377,1.009417426537014,0.6677852887631708
+guava_top_12,fruit_type_specific_extra_trees,1,fruit_type:Guava,32,1.2765316231094377,1.009417426537014,0.6677852887631708
+guava_top_12,fruit_type_specific_extra_trees,1,variety:Red guava,15,1.1911072069057103,0.9599639436216363,-0.20454203662923076
+guava_top_12,fruit_type_specific_extra_trees,1,variety:Thai guava,1,1.2081074455809917,1.2081074455809917,
+guava_top_12,fruit_type_specific_extra_trees,1,variety:White guava,16,1.3556475905987753,1.0433619405799317,0.20678148964843568
+guava_top_12,fruit_type_specific_extra_trees,2,overall,32,1.4813713787520313,1.1943990189211764,0.39664615002698167
+guava_top_12,fruit_type_specific_extra_trees,2,fruit_type:Guava,32,1.4813713787520313,1.1943990189211764,0.39664615002698167
+guava_top_12,fruit_type_specific_extra_trees,2,variety:Red guava,14,1.2516073342574834,1.0881019034707937,-0.29475457601735777
+guava_top_12,fruit_type_specific_extra_trees,2,variety:Thai guava,1,2.2829909808002755,2.2829909808002755,
+guava_top_12,fruit_type_specific_extra_trees,2,variety:White guava,17,1.5918804361395822,1.217902998593309,0.10024746068648771
+guava_top_12,fruit_type_specific_extra_trees,3,overall,32,1.4515300673518796,1.0544010152157302,0.4452469174876692
+guava_top_12,fruit_type_specific_extra_trees,3,fruit_type:Guava,32,1.4515300673518796,1.0544010152157302,0.4452469174876692
+guava_top_12,fruit_type_specific_extra_trees,3,variety:Indian,1,4.411893417828505,4.411893417828505,
+guava_top_12,fruit_type_specific_extra_trees,3,variety:Red guava,11,1.041130976265267,0.8519849107252703,-0.19348831956346801
+guava_top_12,fruit_type_specific_extra_trees,3,variety:Thai guava,2,0.5056742929172297,0.4035275969922387,0.6900788264077355
+guava_top_12,fruit_type_specific_extra_trees,3,variety:White guava,18,1.4048004573051718,1.063891658728467,-0.06971336049105803
+guava_top_12,fruit_type_specific_extra_trees,4,overall,32,1.5450559513356117,1.2136281885157103,0.567625154215534
+guava_top_12,fruit_type_specific_extra_trees,4,fruit_type:Guava,32,1.5450559513356117,1.2136281885157103,0.567625154215534
+guava_top_12,fruit_type_specific_extra_trees,4,variety:Red guava,14,1.2310819621088371,1.1283327026937593,0.026615083940296325
+guava_top_12,fruit_type_specific_extra_trees,4,variety:White guava,18,1.7507530666072835,1.2799691219327833,0.2841512269960731
+guava_top_12,fruit_type_specific_extra_trees,5,overall,32,1.443839122015144,1.1003459516699752,0.6425851423696606
+guava_top_12,fruit_type_specific_extra_trees,5,fruit_type:Guava,32,1.443839122015144,1.1003459516699752,0.6425851423696606
+guava_top_12,fruit_type_specific_extra_trees,5,variety:Red guava,13,0.8622746029199356,0.7264462256006584,0.08797346432891429
+guava_top_12,fruit_type_specific_extra_trees,5,variety:White guava,19,1.7327155102147622,1.356172080033192,0.3821922871079225
+guava_top_9,fruit_type_specific_extra_trees,all,overall,160,1.4295598305115331,1.110927742602667,0.5731802407698111
+guava_top_9,fruit_type_specific_extra_trees,all,fruit_type:Guava,160,1.4295598305115331,1.110927742602667,0.5731802407698111
+guava_top_9,fruit_type_specific_extra_trees,all,variety:Indian,1,4.357434191824112,4.357434191824112,
+guava_top_9,fruit_type_specific_extra_trees,all,variety:Red guava,67,1.1465330873973383,0.9752144979549,-0.11212997039398087
+guava_top_9,fruit_type_specific_extra_trees,all,variety:Thai guava,4,1.4065086766184762,1.1925019637669356,-1.7352591148711203
+guava_top_9,fruit_type_specific_extra_trees,all,variety:White guava,88,1.5521548657612834,1.1736548341654156,0.2824724458109523
+guava_top_9,fruit_type_specific_extra_trees,1,overall,32,1.271869060238987,0.9954474533671426,0.6702077013704056
+guava_top_9,fruit_type_specific_extra_trees,1,fruit_type:Guava,32,1.271869060238987,0.9954474533671426,0.6702077013704056
+guava_top_9,fruit_type_specific_extra_trees,1,variety:Red guava,15,1.1910884720152495,0.968560086149875,-0.20450414451422527
+guava_top_9,fruit_type_specific_extra_trees,1,variety:Thai guava,1,1.3852483841613799,1.3852483841613799,
+guava_top_9,fruit_type_specific_extra_trees,1,variety:White guava,16,1.3361684890070584,0.996291801958691,0.22941299971768825
+guava_top_9,fruit_type_specific_extra_trees,2,overall,32,1.4765380397379213,1.1893850534045405,0.40057690812233293
+guava_top_9,fruit_type_specific_extra_trees,2,fruit_type:Guava,32,1.4765380397379213,1.1893850534045405,0.40057690812233293
+guava_top_9,fruit_type_specific_extra_trees,2,variety:Red guava,14,1.2636614750191286,1.1118577463391885,-0.31981404822347104
+guava_top_9,fruit_type_specific_extra_trees,2,variety:Thai guava,1,2.262743589764317,2.262743589764317,
+guava_top_9,fruit_type_specific_extra_trees,2,variety:White guava,17,1.5772182058014175,1.1900923335548437,0.11674571468102068
+guava_top_9,fruit_type_specific_extra_trees,3,overall,32,1.4326077097775691,1.0462817322173472,0.45961632626069315
+guava_top_9,fruit_type_specific_extra_trees,3,fruit_type:Guava,32,1.4326077097775691,1.0462817322173472,0.45961632626069315
+guava_top_9,fruit_type_specific_extra_trees,3,variety:Indian,1,4.357434191824112,4.357434191824112,
+guava_top_9,fruit_type_specific_extra_trees,3,variety:Red guava,11,1.0211429496083801,0.8304833130991756,-0.1481021315594282
+guava_top_9,fruit_type_specific_extra_trees,3,variety:Thai guava,2,0.6611145856699159,0.5610079405710229,0.47025974803877957
+guava_top_9,fruit_type_specific_extra_trees,3,variety:White guava,18,1.3813084641808815,1.048124939661001,-0.034235608273850415
+guava_top_9,fruit_type_specific_extra_trees,4,overall,32,1.5253408961805865,1.2122567929229766,0.5785890400736766
+guava_top_9,fruit_type_specific_extra_trees,4,fruit_type:Guava,32,1.5253408961805865,1.2122567929229766,0.5785890400736766
+guava_top_9,fruit_type_specific_extra_trees,4,variety:Red guava,14,1.1946541276464453,1.0920963866842937,0.08336792141583149
+guava_top_9,fruit_type_specific_extra_trees,4,variety:White guava,18,1.739611968229221,1.3057148866641743,0.2932329939220104
+guava_top_9,fruit_type_specific_extra_trees,5,overall,32,1.4287621762208653,1.111267681101328,0.6500106084312971
+guava_top_9,fruit_type_specific_extra_trees,5,fruit_type:Guava,32,1.4287621762208653,1.111267681101328,0.6500106084312971
+guava_top_9,fruit_type_specific_extra_trees,5,variety:Red guava,13,0.9995026600876321,0.8323304434084988,-0.2254178255217616
+guava_top_9,fruit_type_specific_extra_trees,5,variety:White guava,19,1.6596843552249543,1.302119475312211,0.43317395110281476
+guava_top_6,fruit_type_specific_extra_trees,all,overall,160,1.5069864931858452,1.1644013721873907,0.5256940601326875
+guava_top_6,fruit_type_specific_extra_trees,all,fruit_type:Guava,160,1.5069864931858452,1.1644013721873907,0.5256940601326875
+guava_top_6,fruit_type_specific_extra_trees,all,variety:Indian,1,4.692034070101972,4.692034070101972,
+guava_top_6,fruit_type_specific_extra_trees,all,variety:Red guava,67,1.2074370195436919,1.023066631437369,-0.2334209870001287
+guava_top_6,fruit_type_specific_extra_trees,all,variety:Thai guava,4,1.4868710709266415,1.2876254549863921,-2.056752430393712
+guava_top_6,fruit_type_specific_extra_trees,all,variety:White guava,88,1.6335384835564597,1.2263206744730821,0.20525606488268933
+guava_top_6,fruit_type_specific_extra_trees,1,overall,32,1.3417207277474101,1.0631511536305838,0.632988255160166
+guava_top_6,fruit_type_specific_extra_trees,1,fruit_type:Guava,32,1.3417207277474101,1.0631511536305838,0.632988255160166
+guava_top_6,fruit_type_specific_extra_trees,1,variety:Red guava,15,1.309728425493423,1.0904145087782573,-0.45640701642478776
+guava_top_6,fruit_type_specific_extra_trees,1,variety:Thai guava,1,1.5097368609729047,1.5097368609729047,
+guava_top_6,fruit_type_specific_extra_trees,1,variety:White guava,16,1.3600719361255937,1.0096801514707447,0.2015954816916985
+guava_top_6,fruit_type_specific_extra_trees,2,overall,32,1.583420542740991,1.286159093411785,0.3106548262325599
+guava_top_6,fruit_type_specific_extra_trees,2,fruit_type:Guava,32,1.583420542740991,1.286159093411785,0.3106548262325599
+guava_top_6,fruit_type_specific_extra_trees,2,variety:Red guava,14,1.4220936095163117,1.226739242452971,-0.6715047900333888
+guava_top_6,fruit_type_specific_extra_trees,2,variety:Thai guava,1,2.2825751672516548,2.2825751672516548,
+guava_top_6,fruit_type_specific_extra_trees,2,variety:White guava,17,1.6575674418404225,1.2764803780931693,0.024461068897859595
+guava_top_6,fruit_type_specific_extra_trees,3,overall,32,1.441244574460387,1.0399431499984026,0.4530809859317845
+guava_top_6,fruit_type_specific_extra_trees,3,fruit_type:Guava,32,1.441244574460387,1.0399431499984026,0.4530809859317845
+guava_top_6,fruit_type_specific_extra_trees,3,variety:Indian,1,4.692034070101972,4.692034070101972,
+guava_top_6,fruit_type_specific_extra_trees,3,variety:Red guava,11,1.01263673200123,0.8107265344804564,-0.12905419965215836
+guava_top_6,fruit_type_specific_extra_trees,3,variety:Thai guava,2,0.8227051545662976,0.6790948958605045,0.17965236028622567
+guava_top_6,fruit_type_specific_extra_trees,3,variety:White guava,18,1.3296054893273803,1.0172202810467157,0.041739163674656354
+guava_top_6,fruit_type_specific_extra_trees,4,overall,32,1.6207012990497767,1.2575914712633542,0.5242509188890456
+guava_top_6,fruit_type_specific_extra_trees,4,fruit_type:Guava,32,1.6207012990497767,1.2575914712633542,0.5242509188890456
+guava_top_6,fruit_type_specific_extra_trees,4,variety:Red guava,14,1.22857562850289,1.1134782306223885,0.03057443678428018
+guava_top_6,fruit_type_specific_extra_trees,4,variety:White guava,18,1.8696695099285223,1.3696795473174384,0.18360340461795766
+guava_top_6,fruit_type_specific_extra_trees,5,overall,32,1.530930338920915,1.1751619926328274,0.5981667675140521
+guava_top_6,fruit_type_specific_extra_trees,5,fruit_type:Guava,32,1.530930338920915,1.1751619926328274,0.5981667675140521
+guava_top_6,fruit_type_specific_extra_trees,5,variety:Red guava,13,0.9292059987457368,0.8083238594069087,-0.05910811242791181
+guava_top_6,fruit_type_specific_extra_trees,5,variety:White guava,19,1.8321028648256747,1.4261565048400353,0.3092856042644204
+guava_top_3,fruit_type_specific_extra_trees,all,overall,160,1.5632574665335826,1.193372724190244,0.489611515553399
+guava_top_3,fruit_type_specific_extra_trees,all,fruit_type:Guava,160,1.5632574665335826,1.193372724190244,0.489611515553399
+guava_top_3,fruit_type_specific_extra_trees,all,variety:Indian,1,4.376506242867283,4.376506242867283,
+guava_top_3,fruit_type_specific_extra_trees,all,variety:Red guava,67,1.1631068901855701,0.9798481561148712,-0.1445153367827361
+guava_top_3,fruit_type_specific_extra_trees,all,variety:Thai guava,4,1.4510007692866032,1.259071740776834,-1.9110450608581573
+guava_top_3,fruit_type_specific_extra_trees,all,variety:White guava,88,1.760648200296145,1.3167842750541823,0.0767620325407119
+guava_top_3,fruit_type_specific_extra_trees,1,overall,32,1.3618164001687878,1.1206955281443656,0.6219120603615103
+guava_top_3,fruit_type_specific_extra_trees,1,fruit_type:Guava,32,1.3618164001687878,1.1206955281443656,0.6219120603615103
+guava_top_3,fruit_type_specific_extra_trees,1,variety:Red guava,15,1.1356867346363613,0.9256874016360062,-0.09505860468105043
+guava_top_3,fruit_type_specific_extra_trees,1,variety:Thai guava,1,1.4533230887802242,1.4533230887802242,
+guava_top_3,fruit_type_specific_extra_trees,1,variety:White guava,16,1.5388000938186568,1.2827264242062115,-0.022029979821021728
+guava_top_3,fruit_type_specific_extra_trees,2,overall,32,1.6129741985250992,1.284451090950856,0.2846822034797911
+guava_top_3,fruit_type_specific_extra_trees,2,fruit_type:Guava,32,1.6129741985250992,1.284451090950856,0.2846822034797911
+guava_top_3,fruit_type_specific_extra_trees,2,variety:Red guava,14,1.3952316861295186,1.1793458924643403,-0.608955071957682
+guava_top_3,fruit_type_specific_extra_trees,2,variety:Thai guava,1,1.9654824681225396,1.9654824681225396,
+guava_top_3,fruit_type_specific_extra_trees,2,variety:White guava,17,1.7512587529987649,1.3309476439884758,-0.08893718449861976
+guava_top_3,fruit_type_specific_extra_trees,3,overall,32,1.3946015360120445,1.0242527133416681,0.4879080724614828
+guava_top_3,fruit_type_specific_extra_trees,3,fruit_type:Guava,32,1.3946015360120445,1.0242527133416681,0.4879080724614828
+guava_top_3,fruit_type_specific_extra_trees,3,variety:Indian,1,4.376506242867283,4.376506242867283,
+guava_top_3,fruit_type_specific_extra_trees,3,variety:Red guava,11,1.0169855622374213,0.855546770943219,-0.1387726073954516
+guava_top_3,fruit_type_specific_extra_trees,3,variety:Thai guava,2,1.105970975433464,0.808740703102286,-0.4825076928219809
+guava_top_3,fruit_type_specific_extra_trees,3,variety:White guava,18,1.2749776414871214,0.965060260971451,0.11886332505154384
+guava_top_3,fruit_type_specific_extra_trees,4,overall,32,1.7280485448877128,1.2714614332675205,0.45914123145456953
+guava_top_3,fruit_type_specific_extra_trees,4,fruit_type:Guava,32,1.7280485448877128,1.2714614332675205,0.45914123145456953
+guava_top_3,fruit_type_specific_extra_trees,4,variety:Red guava,14,1.2102292678419047,1.0703532884395635,0.05931118752421671
+guava_top_3,fruit_type_specific_extra_trees,4,variety:White guava,18,2.041944721491108,1.42787887924482,0.026223128513000127
+guava_top_3,fruit_type_specific_extra_trees,5,overall,32,1.6827283330213818,1.2660028552468097,0.5145293196675627
+guava_top_3,fruit_type_specific_extra_trees,5,fruit_type:Guava,32,1.6827283330213818,1.2660028552468097,0.5145293196675627
+guava_top_3,fruit_type_specific_extra_trees,5,variety:Red guava,13,0.9670172873917018,0.8352086478558635,-0.14705636991714388
+guava_top_3,fruit_type_specific_extra_trees,5,variety:White guava,19,2.0320303163482127,1.5607567866195629,0.15031262385816557
+mango_top_18,fruit_type_specific_extra_trees,all,overall,53,2.3972153660642137,1.9110348744496028,0.7734570666081515
+mango_top_18,fruit_type_specific_extra_trees,all,fruit_type:Mango,53,2.3972153660642137,1.9110348744496028,0.7734570666081515
+mango_top_18,fruit_type_specific_extra_trees,all,variety:Neelam,27,2.572794087855854,1.9780270232507957,-0.03912441483412077
+mango_top_18,fruit_type_specific_extra_trees,all,variety:Totapuri,26,2.200102495854885,1.8414661045406713,-0.02326855510484327
+mango_top_18,fruit_type_specific_extra_trees,1,overall,10,2.739678178689237,2.0388422727145956,0.684517223751797
+mango_top_18,fruit_type_specific_extra_trees,1,fruit_type:Mango,10,2.739678178689237,2.0388422727145956,0.684517223751797
+mango_top_18,fruit_type_specific_extra_trees,1,variety:Neelam,5,3.6193734340060493,2.967629884340834,0.10754652491437522
+mango_top_18,fruit_type_specific_extra_trees,1,variety:Totapuri,5,1.3826818111131742,1.1100546610883577,-1.6341520081213754
+mango_top_18,fruit_type_specific_extra_trees,2,overall,10,3.067940013876156,2.5822681201406077,0.663822392014462
+mango_top_18,fruit_type_specific_extra_trees,2,fruit_type:Mango,10,3.067940013876156,2.5822681201406077,0.663822392014462
+mango_top_18,fruit_type_specific_extra_trees,2,variety:Neelam,5,2.933282974844013,2.4006098376400593,0.14611730159184866
+mango_top_18,fruit_type_specific_extra_trees,2,variety:Totapuri,5,3.1969302224126057,2.763926402641156,0.08699755160875267
+mango_top_18,fruit_type_specific_extra_trees,3,overall,11,2.2601689229204043,1.8289408062390342,0.7450600164787228
+mango_top_18,fruit_type_specific_extra_trees,3,fruit_type:Mango,11,2.2601689229204043,1.8289408062390342,0.7450600164787228
+mango_top_18,fruit_type_specific_extra_trees,3,variety:Neelam,5,2.656930189895837,2.0582687408871343,-2.649156180204008
+mango_top_18,fruit_type_specific_extra_trees,3,variety:Totapuri,6,1.8661729551673103,1.6378341940322843,-0.1273364175541234
+mango_top_18,fruit_type_specific_extra_trees,4,overall,11,2.07632004136813,1.8325534551162865,0.846491465686699
+mango_top_18,fruit_type_specific_extra_trees,4,fruit_type:Mango,11,2.07632004136813,1.8325534551162865,0.846491465686699
+mango_top_18,fruit_type_specific_extra_trees,4,variety:Neelam,5,2.0306482712406306,1.5879425016469035,-0.875854056877287
+mango_top_18,fruit_type_specific_extra_trees,4,variety:Totapuri,6,2.1136261120246123,2.0363959163407723,0.09967960967770617
+mango_top_18,fruit_type_specific_extra_trees,5,overall,11,1.699650294666918,1.3452097765789433,0.8739339383747498
+mango_top_18,fruit_type_specific_extra_trees,5,fruit_type:Mango,11,1.699650294666918,1.3452097765789433,0.8739339383747498
+mango_top_18,fruit_type_specific_extra_trees,5,variety:Neelam,7,1.428593553904785,1.190639257885262,-0.549267065549115
+mango_top_18,fruit_type_specific_extra_trees,5,variety:Totapuri,4,2.0910981307656646,1.6157081842928855,-0.4335795470884656
+mango_top_12,fruit_type_specific_extra_trees,all,overall,53,2.480434946119515,1.9675385176801061,0.7574551281577391
+mango_top_12,fruit_type_specific_extra_trees,all,fruit_type:Mango,53,2.480434946119515,1.9675385176801061,0.7574551281577391
+mango_top_12,fruit_type_specific_extra_trees,all,variety:Neelam,27,2.70151229482541,2.1070018206025862,-0.14570125168506975
+mango_top_12,fruit_type_specific_extra_trees,all,variety:Totapuri,26,2.2277532172989543,1.8227112415682998,-0.049150906470062816
+mango_top_12,fruit_type_specific_extra_trees,1,overall,10,2.773798192307603,2.0178486648215626,0.6766102323557257
+mango_top_12,fruit_type_specific_extra_trees,1,fruit_type:Mango,10,2.773798192307603,2.0178486648215626,0.6766102323557257
+mango_top_12,fruit_type_specific_extra_trees,1,variety:Neelam,5,3.6535699937056276,2.957872314165558,0.09060270127990466
+mango_top_12,fruit_type_specific_extra_trees,1,variety:Totapuri,5,1.4280543142302802,1.0778250154775666,-1.809867134036343
+mango_top_12,fruit_type_specific_extra_trees,2,overall,10,3.116497085689829,2.6376991632046676,0.6530966407540326
+mango_top_12,fruit_type_specific_extra_trees,2,fruit_type:Mango,10,3.116497085689829,2.6376991632046676,0.6530966407540326
+mango_top_12,fruit_type_specific_extra_trees,2,variety:Neelam,5,2.996594714834149,2.512917747676712,0.10885923832958344
+mango_top_12,fruit_type_specific_extra_trees,2,variety:Totapuri,5,3.2319542517267226,2.762480578732623,0.06688313888974062
+mango_top_12,fruit_type_specific_extra_trees,3,overall,11,2.5880932080610126,2.1287622005439313,0.6657156990485772
+mango_top_12,fruit_type_specific_extra_trees,3,fruit_type:Mango,11,2.5880932080610126,2.1287622005439313,0.6657156990485772
+mango_top_12,fruit_type_specific_extra_trees,3,variety:Neelam,5,3.1243434380870156,2.611553522413579,-4.04602848448247
+mango_top_12,fruit_type_specific_extra_trees,3,variety:Totapuri,6,2.0360452431998337,1.726436098985891,-0.34191374926700946
+mango_top_12,fruit_type_specific_extra_trees,4,overall,11,2.0053087358282657,1.7986143473721774,0.8568120653878504
+mango_top_12,fruit_type_specific_extra_trees,4,fruit_type:Mango,11,2.0053087358282657,1.7986143473721774,0.8568120653878504
+mango_top_12,fruit_type_specific_extra_trees,4,variety:Neelam,5,2.0221979167710407,1.668104971971264,-0.8602741562217442
+mango_top_12,fruit_type_specific_extra_trees,4,variety:Totapuri,6,1.991124988246387,1.9073721602062719,0.20101651921928287
+mango_top_12,fruit_type_specific_extra_trees,5,overall,11,1.7608380834939705,1.3202655572460118,0.864693742195683
+mango_top_12,fruit_type_specific_extra_trees,5,fruit_type:Mango,11,1.7608380834939705,1.3202655572460118,0.864693742195683
+mango_top_12,fruit_type_specific_extra_trees,5,variety:Neelam,7,1.5191987901317243,1.162400910733466,-0.7520162425232293
+mango_top_12,fruit_type_specific_extra_trees,5,variety:Totapuri,4,2.118389929377146,1.5965286886429668,-0.4712442380671922
+mango_top_9,fruit_type_specific_extra_trees,all,overall,53,2.4157313335886093,1.9456204435835676,0.7699439393924585
+mango_top_9,fruit_type_specific_extra_trees,all,fruit_type:Mango,53,2.4157313335886093,1.9456204435835676,0.7699439393924585
+mango_top_9,fruit_type_specific_extra_trees,all,variety:Neelam,27,2.601249197215278,2.0688455067439246,-0.062236961840487215
+mango_top_9,fruit_type_specific_extra_trees,all,variety:Totapuri,26,2.2066310730821264,1.8176559549170423,-0.029350453223715656
+mango_top_9,fruit_type_specific_extra_trees,1,overall,10,2.7329540981685625,2.0134699615472966,0.6860639224703453
+mango_top_9,fruit_type_specific_extra_trees,1,fruit_type:Mango,10,2.7329540981685625,2.0134699615472966,0.6860639224703453
+mango_top_9,fruit_type_specific_extra_trees,1,variety:Neelam,5,3.5684113849522876,2.904263461287344,0.1325017071070077
+mango_top_9,fruit_type_specific_extra_trees,1,variety:Totapuri,5,1.484761392660645,1.1226764618072498,-2.0374536953796922
+mango_top_9,fruit_type_specific_extra_trees,2,overall,10,3.1229081310940012,2.6532487189272254,0.6516679208355156
+mango_top_9,fruit_type_specific_extra_trees,2,fruit_type:Mango,10,3.1229081310940012,2.6532487189272254,0.6516679208355156
+mango_top_9,fruit_type_specific_extra_trees,2,variety:Neelam,5,3.0376530023957993,2.5617444143385497,0.08427174485543498
+mango_top_9,fruit_type_specific_extra_trees,2,variety:Totapuri,5,3.205896852292949,2.7447530235159006,0.081868859309982
+mango_top_9,fruit_type_specific_extra_trees,3,overall,11,2.286840761049919,1.9072442322481356,0.7390075139290251
+mango_top_9,fruit_type_specific_extra_trees,3,fruit_type:Mango,11,2.286840761049919,1.9072442322481356,0.7390075139290251
+mango_top_9,fruit_type_specific_extra_trees,3,variety:Neelam,5,2.6505902402887735,2.2420961707917697,-2.6317617725309868
+mango_top_9,fruit_type_specific_extra_trees,3,variety:Totapuri,6,1.9320931749798627,1.6282009501284405,-0.20838656175028225
+mango_top_9,fruit_type_specific_extra_trees,4,overall,11,2.0281877534317156,1.8495936808400815,0.8535260999667973
+mango_top_9,fruit_type_specific_extra_trees,4,fruit_type:Mango,11,2.0281877534317156,1.8495936808400815,0.8535260999667973
+mango_top_9,fruit_type_specific_extra_trees,4,variety:Neelam,5,2.0502019910106437,1.742217024532291,-0.9121543123805893
+mango_top_9,fruit_type_specific_extra_trees,4,variety:Totapuri,6,2.009658353019,1.9390742277632402,0.1860734412809022
+mango_top_9,fruit_type_specific_extra_trees,5,overall,11,1.7659451738522969,1.3750436055648612,0.8639077262621433
+mango_top_9,fruit_type_specific_extra_trees,5,fruit_type:Mango,11,1.7659451738522969,1.3750436055648612,0.8639077262621433
+mango_top_9,fruit_type_specific_extra_trees,5,variety:Neelam,7,1.5467092910414393,1.2296033324766,-0.8160437424903801
+mango_top_9,fruit_type_specific_extra_trees,5,variety:Totapuri,4,2.0951144664801147,1.6295640834693184,-0.4390917380678878
+mango_top_6,fruit_type_specific_extra_trees,all,overall,53,2.38865515038839,1.9575541422278586,0.7750721020797737
+mango_top_6,fruit_type_specific_extra_trees,all,fruit_type:Mango,53,2.38865515038839,1.9575541422278586,0.7750721020797737
+mango_top_6,fruit_type_specific_extra_trees,all,variety:Neelam,27,2.5161812856186883,2.0291991363363038,0.006103075790274803
+mango_top_6,fruit_type_specific_extra_trees,all,variety:Totapuri,26,2.248582019677511,1.8831535714229355,-0.06886109164135767
+mango_top_6,fruit_type_specific_extra_trees,1,overall,10,2.5603222100796676,2.0179466982155314,0.7244719618186114
+mango_top_6,fruit_type_specific_extra_trees,1,fruit_type:Mango,10,2.5603222100796676,2.0179466982155314,0.7244719618186114
+mango_top_6,fruit_type_specific_extra_trees,1,variety:Neelam,5,3.1480610833352616,2.5723937194321627,0.32484249842081925
+mango_top_6,fruit_type_specific_extra_trees,1,variety:Totapuri,5,1.7889133725377788,1.4634996769989002,-3.4093538717085625
+mango_top_6,fruit_type_specific_extra_trees,2,overall,10,3.1957120859352792,2.718048714717892,0.6352373640967113
+mango_top_6,fruit_type_specific_extra_trees,2,fruit_type:Mango,10,3.1957120859352792,2.718048714717892,0.6352373640967113
+mango_top_6,fruit_type_specific_extra_trees,2,variety:Neelam,5,3.0599000886854664,2.5858885434115435,0.0708094524152908
+mango_top_6,fruit_type_specific_extra_trees,2,variety:Totapuri,5,3.3259830005050097,2.85020888602424,0.011798115060956627
+mango_top_6,fruit_type_specific_extra_trees,3,overall,11,2.279643624145763,1.903625577050878,0.740647718039828
+mango_top_6,fruit_type_specific_extra_trees,3,fruit_type:Mango,11,2.279643624145763,1.903625577050878,0.740647718039828
+mango_top_6,fruit_type_specific_extra_trees,3,variety:Neelam,5,2.682579725959909,2.185689743298672,-2.7199528901228773
+mango_top_6,fruit_type_specific_extra_trees,3,variety:Totapuri,6,1.878978253091159,1.6685721051777167,-0.14286060214123397
+mango_top_6,fruit_type_specific_extra_trees,4,overall,11,2.0149635150709457,1.8393498908672283,0.8554299581364436
+mango_top_6,fruit_type_specific_extra_trees,4,fruit_type:Mango,11,2.0149635150709457,1.8393498908672283,0.8554299581364436
+mango_top_6,fruit_type_specific_extra_trees,4,variety:Neelam,5,2.065511817530043,1.7893469225548642,-0.9408188587273782
+mango_top_6,fruit_type_specific_extra_trees,4,variety:Totapuri,6,1.971850327989609,1.8810190311275317,0.21641042605433158
+mango_top_6,fruit_type_specific_extra_trees,5,overall,11,1.7293470359476264,1.3834259328766467,0.8694901335098263
+mango_top_6,fruit_type_specific_extra_trees,5,fruit_type:Mango,11,1.7293470359476264,1.3834259328766467,0.8694901335098263
+mango_top_6,fruit_type_specific_extra_trees,5,variety:Neelam,7,1.5703635665696185,1.303111719656283,-0.8720150588626312
+mango_top_6,fruit_type_specific_extra_trees,5,variety:Totapuri,4,1.977040765872348,1.5239758060122832,-0.28145753020619524
+mango_top_3,fruit_type_specific_extra_trees,all,overall,53,2.4079446421439927,1.987635900864572,0.7714246408592669
+mango_top_3,fruit_type_specific_extra_trees,all,fruit_type:Mango,53,2.4079446421439927,1.987635900864572,0.7714246408592669
+mango_top_3,fruit_type_specific_extra_trees,all,variety:Neelam,27,2.473151722848698,2.0432812483808966,0.03980594813673799
+mango_top_3,fruit_type_specific_extra_trees,all,variety:Totapuri,26,2.3383057409009744,1.929850347674543,-0.15586308270349303
+mango_top_3,fruit_type_specific_extra_trees,1,overall,10,2.616511384217119,1.9148246208512312,0.7122457080223894
+mango_top_3,fruit_type_specific_extra_trees,1,fruit_type:Mango,10,2.616511384217119,1.9148246208512312,0.7122457080223894
+mango_top_3,fruit_type_specific_extra_trees,1,variety:Neelam,5,3.457859193810147,2.9105306995007516,0.18542063306964407
+mango_top_3,fruit_type_specific_extra_trees,1,variety:Totapuri,5,1.31737369157662,0.9191185422017103,-1.3911912108579094
+mango_top_3,fruit_type_specific_extra_trees,2,overall,10,3.038436485553378,2.545950017739268,0.6702571555104346
+mango_top_3,fruit_type_specific_extra_trees,2,fruit_type:Mango,10,3.038436485553378,2.545950017739268,0.6702571555104346
+mango_top_3,fruit_type_specific_extra_trees,2,variety:Neelam,5,2.701358034755646,2.281481110272781,0.27580655664775633
+mango_top_3,fruit_type_specific_extra_trees,2,variety:Totapuri,5,3.34168480284198,2.810418925205755,0.0024455855377149005
+mango_top_3,fruit_type_specific_extra_trees,3,overall,11,2.476956711900326,2.3028481705189745,0.6938085998516005
+mango_top_3,fruit_type_specific_extra_trees,3,fruit_type:Mango,11,2.476956711900326,2.3028481705189745,0.6938085998516005
+mango_top_3,fruit_type_specific_extra_trees,3,variety:Neelam,5,2.5339743729721045,2.358287736652238,-2.3192242955681346
+mango_top_3,fruit_type_specific_extra_trees,3,variety:Totapuri,6,2.4284195637118935,2.2566485320745886,-0.9089616337920376
+mango_top_3,fruit_type_specific_extra_trees,4,overall,11,2.0602353976778978,1.8973082395558836,0.8488606247901082
+mango_top_3,fruit_type_specific_extra_trees,4,fruit_type:Mango,11,2.0602353976778978,1.8973082395558836,0.8488606247901082
+mango_top_3,fruit_type_specific_extra_trees,4,variety:Neelam,5,2.090898728491281,1.8586626820491154,-0.9888207040647763
+mango_top_3,fruit_type_specific_extra_trees,4,variety:Totapuri,6,2.0343295934313264,1.929512870811524,0.16596670449746953
+mango_top_3,fruit_type_specific_extra_trees,5,overall,11,1.7147343357549458,1.3213850771903541,0.8716863892795655
+mango_top_3,fruit_type_specific_extra_trees,5,fruit_type:Mango,11,1.7147343357549458,1.3213850771903541,0.8716863892795655
+mango_top_3,fruit_type_specific_extra_trees,5,variety:Neelam,7,1.4594470447489787,1.160540366272826,-0.6169090778025541
+mango_top_3,fruit_type_specific_extra_trees,5,variety:Totapuri,4,2.0876752938017455,1.6028633212960286,-0.42889024721455216
