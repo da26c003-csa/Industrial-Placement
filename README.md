@@ -79,3 +79,8 @@ white-reference information.
 | `save_showcase_model.py` | Fits and saves the model used by the demonstration app. |
 | `app.py` | Runs the Streamlit demonstration. |
 
+## Important Scripts 
+
+Run Streamlit App
+` python -m streamlit run app.py `
+
